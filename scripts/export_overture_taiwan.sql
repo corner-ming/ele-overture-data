@@ -1,6 +1,6 @@
 -- Extract Taiwan food & drink places from the latest Overture Maps release
 -- directly via S3 HTTP range requests (no full multi-GB download required).
--- Note: `latest_release` is injected by the workflow from https://stac.overturemaps.org/catalog.json
+-- Note: `latest_release` is injected by the workflow from the Overture S3 bucket
 -- or passed via `-c "SET VARIABLE latest_release = '...';"` when running locally.
 
 INSTALL spatial;
@@ -8,14 +8,17 @@ INSTALL httpfs;
 LOAD spatial;
 LOAD httpfs;
 
-SET s3_region = 'us-west-2';
+CREATE OR REPLACE SECRET (
+    TYPE s3,
+    REGION 'us-west-2'
+);
 
 COPY (
     WITH filtered AS (
         SELECT
             id,
             trim(names.primary) AS name,
-            coalesce(categories.primary, '') AS category,
+            coalesce(basic_category, '') AS category,
             coalesce(taxonomy.primary, '') AS taxonomy,
             round(ST_Y(geometry), 6) AS lat,
             round(ST_X(geometry), 6) AS lng,
@@ -37,40 +40,50 @@ COPY (
             AND length(trim(names.primary)) > 0
             AND coalesce(confidence, 0.0) >= 0.45
             AND (
-                -- Keep food & drink venues
-                coalesce(categories.primary, '') ILIKE '%restaurant%'
-                OR coalesce(categories.primary, '') ILIKE '%cafe%'
-                OR coalesce(categories.primary, '') ILIKE '%coffee%'
-                OR coalesce(categories.primary, '') ILIKE '%bakery%'
-                OR coalesce(categories.primary, '') ILIKE '%tea%'
-                OR coalesce(categories.primary, '') ILIKE '%bubble%'
-                OR coalesce(categories.primary, '') ILIKE '%dessert%'
-                OR coalesce(categories.primary, '') ILIKE '%ice_cream%'
-                OR coalesce(categories.primary, '') ILIKE '%bistro%'
-                OR coalesce(categories.primary, '') ILIKE '%fast_food%'
-                OR coalesce(categories.primary, '') ILIKE '%food_court%'
-                OR coalesce(categories.primary, '') ILIKE '%food_stand%'
-                OR coalesce(categories.primary, '') ILIKE '%breakfast%'
-                OR coalesce(categories.primary, '') ILIKE '%brunch%'
-                OR coalesce(categories.primary, '') ILIKE '%ramen%'
-                OR coalesce(categories.primary, '') ILIKE '%noodle%'
-                OR coalesce(categories.primary, '') ILIKE '%sushi%'
-                OR coalesce(categories.primary, '') ILIKE '%izakaya%'
-                OR coalesce(categories.primary, '') ILIKE '%bar%'
-                OR coalesce(categories.primary, '') ILIKE '%pub%'
-                OR coalesce(categories.primary, '') ILIKE '%pizza%'
-                OR coalesce(categories.primary, '') ILIKE '%burger%'
-                OR coalesce(categories.primary, '') ILIKE '%steak%'
-                OR coalesce(categories.primary, '') ILIKE '%hotpot%'
-                OR coalesce(categories.primary, '') ILIKE '%bbq%'
-                OR coalesce(categories.primary, '') ILIKE '%barbecue%'
-                OR coalesce(categories.primary, '') ILIKE '%diner%'
-                OR coalesce(categories.primary, '') ILIKE '%snack%'
-                OR coalesce(categories.primary, '') ILIKE '%juice%'
-                OR coalesce(categories.primary, '') ILIKE '%sandwich%'
-                OR coalesce(taxonomy.primary, '') ILIKE '%eat_and_drink%'
+                coalesce(basic_category, '') ILIKE '%restaurant%'
+                OR coalesce(basic_category, '') ILIKE '%cafe%'
+                OR coalesce(basic_category, '') ILIKE '%coffee%'
+                OR coalesce(basic_category, '') ILIKE '%bakery%'
+                OR coalesce(basic_category, '') ILIKE '%tea%'
+                OR coalesce(basic_category, '') ILIKE '%dessert%'
+                OR coalesce(basic_category, '') ILIKE '%ice_cream%'
+                OR coalesce(basic_category, '') ILIKE '%fast_food%'
+                OR coalesce(basic_category, '') ILIKE '%food%'
+                OR coalesce(basic_category, '') ILIKE '%bar%'
+                OR coalesce(basic_category, '') ILIKE '%pub%'
+                OR coalesce(basic_category, '') ILIKE '%snack%'
+                OR coalesce(basic_category, '') ILIKE '%drink%'
                 OR coalesce(taxonomy.primary, '') ILIKE '%restaurant%'
                 OR coalesce(taxonomy.primary, '') ILIKE '%cafe%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%coffee%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%bakery%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%tea%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%bubble%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%dessert%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%ice_cream%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%bistro%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%fast_food%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%food_court%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%food_stand%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%breakfast%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%brunch%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%ramen%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%noodle%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%sushi%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%izakaya%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%bar%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%pub%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%pizza%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%burger%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%steak%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%hotpot%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%bbq%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%barbecue%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%diner%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%snack%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%juice%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%sandwich%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%eat_and_drink%'
             )
     )
     SELECT * FROM filtered
