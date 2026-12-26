@@ -34,7 +34,6 @@ jobs:
           if [ -n "${{ github.event.inputs.release_override }}" ]; then
             REL="${{ github.event.inputs.release_override }}"
           else
-            # Primary: query public S3 bucket directly (no STAC HTTP 429 on shared GH runners)
             REL="$(curl -fsSL 'https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/?list-type=2&delimiter=/&prefix=release/' \
               | grep -oE 'release/[0-9]{4}-[0-9]{2}-[0-9]{2}\.[0-9]+' \
               | sed 's|release/||' \
@@ -51,11 +50,12 @@ jobs:
           echo "release=$REL" >> "$GITHUB_OUTPUT"
           echo "Using Overture release: $REL"
 
-      - name: Install DuckDB CLI
+      - name: Install DuckDB CLI & Pillow
         run: |
           curl -fsSL https://install.duckdb.org | sh
           echo "$HOME/.duckdb/cli/latest" >> "$GITHUB_PATH"
           "$HOME/.duckdb/cli/latest/duckdb" --version
+          python3 -m pip install --quiet pillow
 
       - name: Query Taiwan food places from Overture S3
         run: |
@@ -92,9 +92,14 @@ jobs:
             --title "Taiwan Overture Food Places (${{ steps.meta.outputs.release }})" \
             --notes "Automated monthly snapshot of Taiwan food & drink places from Overture Maps Foundation (release \`${{ steps.meta.outputs.release }}\`)."
 
-      - name: Build spatial web tiles
+      - name: Build GitHub Brand Logos CDN
         run: |
-          python3 scripts/build_web_tiles.py out/overture_taiwan_food.jsonl pages "${{ steps.meta.outputs.release }}"
+          python3 scripts/build_brand_assets.py data/chain_brands.tsv pages/logos
+          ls -lh pages/logos/summary.json
+
+      - name: Build spatial web tiles with pre-crawled photos
+        run: |
+          python3 scripts/build_web_tiles.py out/overture_taiwan_food.jsonl pages "${{ steps.meta.outputs.release }}" --crawl-photos
           ls -lh pages/tiles/index.json
 
       - name: Setup Pages
