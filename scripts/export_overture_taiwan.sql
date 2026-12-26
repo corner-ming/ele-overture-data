@@ -39,6 +39,27 @@ COPY (
             AND names.primary IS NOT NULL
             AND length(trim(names.primary)) > 0
             AND coalesce(confidence, 0.0) >= 0.45
+            AND NOT (
+                coalesce(basic_category, '') ILIKE '%bed_and_breakfast%'
+                OR coalesce(basic_category, '') ILIKE '%hotel%'
+                OR coalesce(basic_category, '') ILIKE '%motel%'
+                OR coalesce(basic_category, '') ILIKE '%hostel%'
+                OR coalesce(basic_category, '') ILIKE '%lodging%'
+                OR coalesce(basic_category, '') ILIKE '%resort%'
+                OR coalesce(basic_category, '') ILIKE '%campground%'
+                OR coalesce(basic_category, '') ILIKE '%guesthouse%'
+                OR coalesce(basic_category, '') ILIKE '%public_plaza%'
+                OR coalesce(basic_category, '') ILIKE '%public_utility%'
+                OR coalesce(basic_category, '') ILIKE '%wholesaler%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%bed_and_breakfast%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%hotel%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%motel%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%hostel%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%lodging%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%resort%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%campground%'
+                OR coalesce(taxonomy.primary, '') ILIKE '%guesthouse%'
+            )
             AND (
                 coalesce(basic_category, '') ILIKE '%restaurant%'
                 OR coalesce(basic_category, '') ILIKE '%cafe%'
