@@ -16,13 +16,14 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
 GRID_SCALE = 20  # 1 / 20 = 0.05 deg (~5.5 km lat x ~5.0 km lng in Taiwan)
-MAX_CRAWL_VENUES = 800
-MAX_CRAWL_SECONDS = 40.0
+MAX_CRAWL_VENUES = 10000
+MAX_CRAWL_SECONDS = 240.0
 MAX_HEAD_BYTES = 48 * 1024
 
 EXCLUDED_CATEGORIES = (
     "bed_and_breakfast", "hotel", "motel", "hostel", "lodging", "resort",
     "campground", "guesthouse", "vacation_rental", "public_plaza", "public_utility",
+    "public_transit", "bus_station", "train_station",
     "wholesaler", "eyewear", "optician", "electronics", "computer", "beauty",
     "salon", "hospital", "clinic", "school", "church", "temple", "museum",
     "real_estate", "bank", "gas_station", "parking",
@@ -34,8 +35,15 @@ LODGING_NAME_KEYWORDS = (
     "民宿", "旅店", "旅館", "商旅", "賓館", "汽車旅館", "大飯店",
 )
 
+STUB_NAME_RE = re.compile(r"^(?:台北|新北|大安|信義|台中|高雄)?[\u4e00-\u9fff]{1,2}店$")
+
 EXPLICIT_FOOD_HINTS = (
     "restaurant", "cafe", "coffee", "bakery", "bar", "tea", "bistro", "buffet", "dining",
+)
+
+PRIORITY_BOOKING_HOSTS = (
+    "inline.app", "ichefpos.com", "oddle.me", "eztable.com",
+    "shoplineapp.com", "opentable", "ocard.co", "eats365",
 )
 
 BLOCKED_HOSTS = (
@@ -43,10 +51,14 @@ BLOCKED_HOSTS = (
     "google.com", "goo.gl", "maps.app.goo.gl", "twitter.com", "x.com",
     "tiktok.com", "youtube.com", "youtu.be", "ubereats.com", "foodpanda.com",
     "linktr.ee", "threads.net",
+    "wretch.cc", "pixnet.net", "blogspot.com", "yahoo.com", "wordpress.com",
+    "tumblr.com", "wixsite.com",
 )
 
 BAD_IMAGE_HINTS = (
-    ".svg", ".ico", "favicon", "sprite", "spacer", "blank.", "1x1", "pixel", "logo_default",
+    ".svg", ".ico", "favicon", "sprite", "spacer", "blank.", "1x1", "pixel",
+    "logo_default", "yahoo_default", "default_logo", "no-image", "noimage",
+    "placeholder", "avatar",
 )
 
 META_TAG_RE = re.compile(r"<meta\b[^>]*>", re.I | re.S)
@@ -55,7 +67,10 @@ ATTR_CONTENT_RE = re.compile(r"""content\s*=\s*["']([^"']+)["']""", re.I)
 
 
 def is_excluded_non_food(name: str, category: str, taxonomy: str) -> bool:
-    name_l = name.lower()
+    name_s = name.strip()
+    if len(name_s) <= 1 or STUB_NAME_RE.match(name_s):
+        return True
+    name_l = name_s.lower()
     cat_l = category.lower()
     tax_l = taxonomy.lower()
     combined = f"{cat_l} {tax_l}"
@@ -137,7 +152,7 @@ def crawl_website_photos(website_urls: list[str]) -> dict[str, str]:
         return results
 
     deadline = time.monotonic() + MAX_CRAWL_SECONDS
-    with ThreadPoolExecutor(max_workers=24) as pool:
+    with ThreadPoolExecutor(max_workers=48) as pool:
         futs = {pool.submit(fetch_og_image, u): u for u in unique}
         for fut in as_completed(futs):
             if time.monotonic() >= deadline:
@@ -201,8 +216,11 @@ def main() -> None:
             phone = (row.get("phone") or "").strip()
             website = (row.get("website") or "").strip()
 
-            if do_crawl and conf >= 0.72 and is_eligible_website(website):
-                crawl_candidates.append((-conf, website))
+            if do_crawl and conf >= 0.55 and is_eligible_website(website):
+                web_l = website.lower()
+                is_booking = any(h in web_l for h in PRIORITY_BOOKING_HOSTS)
+                priority_key = (0 if is_booking else 1, -conf)
+                crawl_candidates.append((priority_key, website))
 
             key = f"{math.floor(lat_f * GRID_SCALE)}_{math.floor(lng_f * GRID_SCALE)}"
             record = [rid, name, cat, tax, round(lat_f, 5), round(lng_f, 5), full_addr, phone, website, ""]
