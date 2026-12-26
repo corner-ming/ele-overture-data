@@ -14,26 +14,26 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from PIL import Image
 
 BASE_CDN = "https://corner-ming.github.io/ele-overture-data/logos"
-UA = "EleFoodPicker/1.3.4 (https://corner-ming.github.io/ele-releases/)"
+UA = "EleFoodPicker/1.4.0 (https://corner-ming.github.io/ele-releases/)"
 
 # Curated verified sources for chains currently missing a crisp faviconV2 icon.
-# Each entry may provide: itunes (tuple of (term, must_match_keywords)) and/or wiki (tuple of (lang, title))
-# and/or direct_url.
+# Each entry may provide: domain (official website domain), itunes (tuple of (term, must_match_keywords)),
+# wiki (tuple of (lang, title)), and/or direct_url.
 EXTRA_SOURCES = {
-    "8way": {"itunes": ("八方雲集", ("八方", "8way"))},
+    "8way": {"itunes": ("八方雲集", ("八方", "8way")), "domain": "8way.com.tw"},
     "mcd": {"itunes": ("麥當勞", ("麥當勞", "mcdonald")), "wiki": ("en", "McDonald's")},
-    "bk": {"wiki": ("zh", "漢堡王")},
+    "bk": {"wiki": ("zh", "漢堡王"), "domain": "burgerking.com.tw"},
     "louisa": {"itunes": ("路易莎咖啡", ("路易莎", "louisa")), "wiki": ("zh", "路易莎咖啡")},
-    "cama": {"itunes": ("cama café", ("cama",))},
+    "cama": {"itunes": ("cama café", ("cama",)), "domain": "camacafe.com"},
     "50lan": {"wiki": ("zh", "50嵐")},
-    "chingshin": {"wiki": ("zh", "清心福全")},
-    "sushiro": {"itunes": ("台灣壽司郎", ("壽司郎", "sushiro"))},
-    "kurasushi": {"wiki": ("zh", "藏壽司")},
+    "chingshin": {"domain": "chingshin.tw", "itunes": ("清心福全", ("清心", "chingshin")), "wiki": ("zh", "清心福全")},
+    "sushiro": {"itunes": ("台灣壽司郎", ("壽司郎", "sushiro")), "domain": "sushiro.com.tw"},
+    "kurasushi": {"domain": "kurasushi.tw", "itunes": ("藏壽司", ("藏壽司", "kurasushi")), "wiki": ("zh", "藏壽司")},
     "wowprime": {"itunes": ("王品瘋美食", ("王品", "wowprime"))},
     "thaitown": {"itunes": ("wa10 瓦城", ("瓦城", "wa10"))},
     "napoli": {"wiki": ("zh", "拿坡里披薩·炸雞"), "itunes": ("三商i美食卡", ("三商",))},
-    "tkk": {"wiki": ("zh", "頂呱呱")},
-    "jgssg": {"wiki": ("zh", "繼光香香雞")},
+    "tkk": {"wiki": ("zh", "頂呱呱"), "domain": "tkkinc.com.tw"},
+    "jgssg": {"wiki": ("zh", "繼光香香雞"), "domain": "jgssg.com.tw"},
     "3s": {"itunes": ("三商i美食卡", ("三商",))},
     "tonkatsu": {"itunes": ("三商i美食卡", ("三商",))},
     "hilife": {"itunes": ("Hi-Life VIP", ("hi-life", "hilife", "萊爾富"))},
@@ -43,8 +43,8 @@ EXTRA_SOURCES = {
     "muji": {"wiki": ("zh", "無印良品")},
     "innout": {"wiki": ("en", "In-N-Out_Burger")},
     "coldstone": {"wiki": ("en", "Cold_Stone_Creamery")},
-    "dandan": {"wiki": ("zh", "丹丹漢堡")},
-    "4way": {"wiki": ("zh", "四海遊龍")},
+    "dandan": {"wiki": ("zh", "丹丹漢堡"), "domain": "dandanburger.com"},
+    "4way": {"domain": "yuloong.com.tw", "wiki": ("zh", "四海遊龍")},
     "tasty": {"wiki": ("zh", "西堤牛排")},
     "ichiran": {"wiki": ("zh", "一蘭")},
     "haidilao": {"itunes": ("Haidilao", ("haidilao", "海底撈")), "wiki": ("en", "Haidilao")},
@@ -71,6 +71,39 @@ EXTRA_SOURCES = {
     "ov_cometrue_coffee": {"itunes": ("成真咖啡", ("成真", "cometrue"))},
     "ov_umai": {"itunes": ("屋馬", ("屋馬", "umai"))},
     "ov_6owldoor": {"itunes": ("六扇門", ("六扇門",))},
+    # Newly added 32 popular Taiwan chains
+    "chunfunhow": {"domain": "chunfunhow.com", "itunes": ("春芳號", ("春芳號", "chun fun"))},
+    "seventea": {"domain": "seven-tea.com", "itunes": ("七盞茶", ("七盞茶", "seventea"))},
+    "mubai": {"domain": "mubai.com.tw", "itunes": ("沐白", ("沐白",))},
+    "bayao": {"domain": "8yotea.com", "itunes": ("八曜和茶", ("八曜", "8yo"))},
+    "teamagic": {"domain": "teamagic.com.tw", "itunes": ("茶の魔手", ("茶の魔手", "茶之魔手", "茶魔"))},
+    "rosehouse": {"domain": "rosehouse.com.tw", "itunes": ("先喝道", ("先喝道", "古典玫瑰園"))},
+    "unocha": {"domain": "unocha.com.tw", "itunes": ("烏弄", ("烏弄",))},
+    "johnblacktea": {"domain": "johnblacktea.com"},
+    "huada": {"domain": "huadamilktea.com", "wiki": ("zh", "樺達奶茶")},
+    "ijysheng": {"domain": "ijysheng.com", "itunes": ("一之軒", ("一之軒", "ijysheng"))},
+    "tiramisu_tw": {"domain": "tiramisu.com.tw", "itunes": ("提拉米蘇精緻蛋糕", ("提拉米蘇",))},
+    "pbcafe": {"domain": "pbcafe.com.tw", "itunes": ("彼得好咖啡", ("彼得好", "pbcafe"))},
+    "semuer": {"domain": "semuer.com.tw"},
+    "mrmark": {"domain": "mrmark.com.tw", "itunes": ("馬可先生", ("馬可", "mrmark"))},
+    "imei": {"domain": "imeifoods.com.tw", "wiki": ("zh", "義美食品")},
+    "zhanlu": {"domain": "zhanlu.com.tw", "itunes": ("湛盧咖啡", ("湛盧",))},
+    "hwroasters": {"domain": "hwroasters.com", "itunes": ("黑沃咖啡", ("黑沃", "hwroasters"))},
+    "movenpick_tw": {"domain": "movenpick-cafe.com.tw", "itunes": ("莫凡彼", ("莫凡彼", "movenpick"))},
+    "thaitai": {"domain": "thaitai.com.tw"},
+    "sihaidoujiang": {"domain": "sihai.com.tw"},
+    "yonghedoujiang": {"wiki": ("zh", "永和豆漿")},
+    "twogchicken": {"domain": "2gchicken.com"},
+    "laojing": {"domain": "laojing.com.tw", "itunes": ("老井", ("老井",))},
+    "crun": {"domain": "crun.com.tw", "itunes": ("碳佐麻里", ("碳佐",))},
+    "chanchi": {"domain": "chanchi.com.tw"},
+    "syabuyo": {"domain": "syabuyo.com.tw"},
+    "hanoktofu": {"domain": "hanoktofu.com.tw", "itunes": ("豆府鐵粉卡", ("豆府",))},
+    "katsuya_tw": {"domain": "katsuya-taiwan.com"},
+    "katsumasa": {"domain": "katsumasa.com.tw"},
+    "tonchin": {"domain": "tonchin.com.tw"},
+    "rakumenya": {"domain": "rakumenya.com.tw"},
+    "grazie": {"domain": "grazie.com.tw", "itunes": ("雲雀", ("雲雀", "古拉爵"))},
 }
 
 BAD_WIKI_FILE_HINTS = (
@@ -98,6 +131,24 @@ def fetch_json(url: str, timeout: float = 8.0):
         return json.loads(raw.decode("utf-8"))
     except Exception:
         return None
+
+
+def lookup_domain_logo(domain: str) -> bytes | None:
+    enc = urllib.parse.quote(f"https://{domain}", safe="")
+    urls = (
+        f"https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url={enc}&size=256",
+        f"https://www.google.com/s2/favicons?domain={urllib.parse.quote(domain, safe='')}&sz=256",
+    )
+    for u in urls:
+        raw = fetch_bytes(u, timeout=6.0)
+        if raw:
+            try:
+                im = Image.open(io.BytesIO(raw))
+                if min(im.size) >= 64:
+                    return raw
+            except Exception:
+                continue
+    return None
 
 
 def lookup_itunes_logo(term: str, must_match: tuple[str, ...]) -> str | None:
@@ -184,6 +235,8 @@ def process_brand(brand: dict, out_dir: str) -> tuple[dict, str]:
             candidates.append(("direct", extra["direct_url"]))
         if "itunes" in extra:
             candidates.append(("itunes", extra["itunes"]))
+        if "domain" in extra:
+            candidates.append(("domain", extra["domain"]))
         if "wiki" in extra:
             candidates.append(("wiki", extra["wiki"]))
 
@@ -191,6 +244,11 @@ def process_brand(brand: dict, out_dir: str) -> tuple[dict, str]:
         candidates.append(("existing", brand["logoUrl"]))
 
     for kind, spec in candidates:
+        if kind == "domain":
+            raw = lookup_domain_logo(spec)
+            if raw and save_normalized_png(raw, dest):
+                return ({**brand, "resolvedLogoUrl": f"{BASE_CDN}/{bid}.png"}, kind)
+            continue
         url = None
         if kind in ("direct", "existing"):
             url = spec
@@ -240,7 +298,7 @@ def main() -> None:
             brands.append({"id": bid, "keywords": kws, "monogram": mono, "bg": bg, "fg": fg, "logoUrl": logo})
 
     results_by_id: dict[str, dict] = {}
-    stats: dict[str, int] = {"existing": 0, "itunes": 0, "wiki": 0, "direct": 0, "none": 0}
+    stats: dict[str, int] = {"existing": 0, "itunes": 0, "domain": 0, "wiki": 0, "direct": 0, "none": 0}
 
     with ThreadPoolExecutor(max_workers=16) as pool:
         futs = [pool.submit(process_brand, b, out_dir) for b in brands]
