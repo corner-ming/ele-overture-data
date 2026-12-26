@@ -13,11 +13,16 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 jobs:
   build-snapshot:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -86,3 +91,20 @@ jobs:
             --latest \
             --title "Taiwan Overture Food Places (${{ steps.meta.outputs.release }})" \
             --notes "Automated monthly snapshot of Taiwan food & drink places from Overture Maps Foundation (release \`${{ steps.meta.outputs.release }}\`)."
+
+      - name: Build spatial web tiles
+        run: |
+          python3 scripts/build_web_tiles.py out/overture_taiwan_food.jsonl pages "${{ steps.meta.outputs.release }}"
+          ls -lh pages/tiles/index.json
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: pages
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
