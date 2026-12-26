@@ -40,10 +40,9 @@ jobs:
 
       - name: Install DuckDB CLI
         run: |
-          curl -fsSL https://github.com/duckdb/duckdb/releases/latest/download/duckdb_cli-linux-amd64.zip -o duckdb.zip
-          unzip -q duckdb.zip
-          chmod +x duckdb
-          ./duckdb --version
+          curl -fsSL https://install.duckdb.org | sh
+          echo "$HOME/.duckdb/cli/latest" >> "$GITHUB_PATH"
+          "$HOME/.duckdb/cli/latest/duckdb" --version
 
       - name: Query Taiwan food places from Overture S3
         run: |
@@ -52,7 +51,7 @@ jobs:
             echo "SET VARIABLE latest_release = '${{ steps.meta.outputs.release }}';"
             cat scripts/export_overture_taiwan.sql
           } > /tmp/run_overture.sql
-          ./duckdb < /tmp/run_overture.sql
+          duckdb < /tmp/run_overture.sql
           ROW_COUNT=$(wc -l < out/overture_taiwan_food.jsonl)
           echo "Exported rows: $ROW_COUNT"
           gzip -9 -k out/overture_taiwan_food.jsonl
