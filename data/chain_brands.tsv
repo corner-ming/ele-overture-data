@@ -1,418 +1,450 @@
 # id	keywords	monogram	brandColorHex	textColorHex	logoUrl
-mcd	麥當勞|mcdonald	M	0xFFDA291C	0xFFFFC72C	
-kfc	肯德基|kfc	KFC	0xFFE4002B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kfcclub.com.tw&size=256
-mos	摩斯漢堡|mos burger|摩斯	MOS	0xFF00703C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mos.jp&size=256
-bk	漢堡王|burger king	BK	0xFFD62300	0xFFF5EBDC	
-subway	subway|賽百味	SUB	0xFF008C15	0xFFFFC600	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.subway.co.jp&size=256
-pizzahut	必勝客|pizza hut	PH	0xFFEE3A43	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.pizzahut.com.tw&size=256
-dominos	達美樂|domino	DM	0xFF006491	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dominos.com.tw&size=256
-napoli	拿坡里|napoli	拿坡里	0xFFE60012	0xFFFFFFFF	
-21plus	21世紀|21plus|21風味館	21	0xFFF26522	0xFFFFFFFF	
-tkk	頂呱呱|tkk	TKK	0xFF009944	0xFFFFFFFF	
+mcd	麥當勞|mcdonald	M	0xFFDA291C	0xFFFFC72C	https://corner-ming.github.io/ele-overture-data/logos/mcd.png
+kfc	肯德基|kfc	KFC	0xFFE4002B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/kfc.png
+mos	摩斯漢堡|mos burger|摩斯	MOS	0xFF00703C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/mos.png
+bk	漢堡王|burger king	BK	0xFFD62300	0xFFF5EBDC	https://corner-ming.github.io/ele-overture-data/logos/bk.png
+subway	subway|賽百味	SUB	0xFF008C15	0xFFFFC600	https://corner-ming.github.io/ele-overture-data/logos/subway.png
+pizzahut	必勝客|pizza hut	PH	0xFFEE3A43	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/pizzahut.png
+dominos	達美樂|domino	DM	0xFF006491	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/dominos.png
+napoli	拿坡里|napoli	拿坡里	0xFFE60012	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/napoli.png
+21plus	21世紀|21plus|21風味館	21	0xFFF26522	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/21plus.png
+tkk	頂呱呱|tkk	TKK	0xFF009944	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/tkk.png
 jgssg	繼光香香雞	繼光	0xFFE60012	0xFFFFD100	
-wendys	wendy's|溫蒂漢堡	W	0xFFE2203D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wendys.com&size=256
-shakeshack	shake shack	SS	0xFF60B244	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.shakeshack.com&size=256
-fiveguys	five guys	5G	0xFFD21034	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.fiveguys.com&size=256
-innout	in-n-out	INO	0xFFDA291C	0xFFFFC72C	
-chipotle	chipotle	CHP	0xFF451400	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chipotle.com&size=256
-starbucks	星巴克|starbucks	SB	0xFF00704A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.starbucks.com&size=256
-louisa	路易莎|louisa	L	0xFFE86100	0xFFFFFFFF	
-85c	85度c|85°c|85c	85°C	0xFFC8102E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.85cafe.com&size=256
-cama	cama|cama café|cama cafe	cama	0xFFF5B800	0xFF1F1F1F	
-mrbrown	伯朗咖啡|mr. brown|mr brown	伯朗	0xFF5D3A1A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mrbrown.com.tw&size=256
-ikari	怡客咖啡|ikari	怡客	0xFF005A32	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ikari.com.tw&size=256
+wendys	wendy's|溫蒂漢堡	W	0xFFE2203D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/wendys.png
+shakeshack	shake shack	SS	0xFF60B244	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/shakeshack.png
+fiveguys	five guys	5G	0xFFD21034	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/fiveguys.png
+innout	in-n-out	INO	0xFFDA291C	0xFFFFC72C	https://corner-ming.github.io/ele-overture-data/logos/innout.png
+chipotle	chipotle	CHP	0xFF451400	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/chipotle.png
+starbucks	星巴克|starbucks	SB	0xFF00704A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/starbucks.png
+louisa	路易莎|louisa	L	0xFFE86100	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/louisa.png
+85c	85度c|85°c|85c	85°C	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/85c.png
+cama	cama|cama café|cama cafe	cama	0xFFF5B800	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/cama.png
+mrbrown	伯朗咖啡|mr. brown|mr brown	伯朗	0xFF5D3A1A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/mrbrown.png
+ikari	怡客咖啡|ikari	怡客	0xFF005A32	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ikari.png
 dante	丹堤咖啡|dante	丹堤	0xFF4E342E	0xFFFFFFFF	
-secondfloor	貳樓|second floor	2F	0xFF3E352F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.secondfloorcafe.com&size=256
-haagendazs	哈根達斯|häagen-dazs|haagen-dazs	HD	0xFF5E0D25	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.haagen-dazs.com.tw&size=256
-misterdonut	mister donut|統一多拿滋	MD	0xFFF4B400	0xFF4A2511	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.misterdonut.jp&size=256
-coldstone	cold stone|酷聖石	CS	0xFFB81D24	0xFFFFFFFF	
+secondfloor	貳樓|second floor	2F	0xFF3E352F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/secondfloor.png
+haagendazs	哈根達斯|häagen-dazs|haagen-dazs	HD	0xFF5E0D25	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/haagendazs.png
+misterdonut	mister donut|統一多拿滋	MD	0xFFF4B400	0xFF4A2511	https://corner-ming.github.io/ele-overture-data/logos/misterdonut.png
+coldstone	cold stone|酷聖石	CS	0xFFB81D24	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/coldstone.png
 donutes	多那之|donutes	多那之	0xFF2B2118	0xFFFFFFFF	
 woosa	woosa|屋莎	woosa	0xFF2D5F7E	0xFFFFFFFF	
-peets	peet's|peets	Peet's	0xFF3E2C23	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.peets.com&size=256
-panera	panera	PB	0xFF54731A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.panerabread.com&size=256
-50lan	50嵐|五十嵐	50嵐	0xFFFFD100	0xFF003A8F	
+peets	peet's|peets	Peet's	0xFF3E2C23	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/peets.png
+panera	panera	PB	0xFF54731A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/panera.png
+50lan	50嵐|五十嵐	50嵐	0xFFFFD100	0xFF003A8F	https://corner-ming.github.io/ele-overture-data/logos/50lan.png
 chingshin	清心福全|清心	清心	0xFF00843D	0xFFFFFFFF	
-kebuke	可不可熟成紅茶|可不可|kebuke	KEBUKE	0xFF0E2A47	0xFFD4AF37	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kebuke.com&size=256
-milksha	迷客夏|milksha	迷客夏	0xFF2E5E3E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.milksha.com&size=256
-macu	麻古茶坊|麻古|macu	麻古	0xFFCC1E26	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.macutea.com.tw&size=256
-dayungs	大苑子|dayung	大苑子	0xFF7CB518	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dayungs.com&size=256
-guiji	龜記|guiji	龜記	0xFF1F4D3A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.guiji-group.com&size=256
-truedan	珍煮丹|truedan	珍煮丹	0xFF2B1E1A	0xFFD9A641	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.truedan.com.tw&size=256
-hechalou	鶴茶樓|hechalou	鶴茶樓	0xFF24443B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hechaloutea.com.tw&size=256
-aniceholiday	一沐日|aniceholiday	一沐日	0xFF2F5D46	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.aniceholiday.com.tw&size=256
-chunshuitang	春水堂|chun shui tang	春水堂	0xFF8B1E1E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chunshuitang.com.tw&size=256
-presotea	鮮茶道|presotea	鮮茶道	0xFF007A33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.presotea.com&size=256
-teatop	tea top|第一味|teatop	TT	0xFFE85D04	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.teatop.com.tw&size=256
-wanpo	萬波|wanpo	萬波	0xFF1D3557	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wanpotea.com&size=256
+kebuke	可不可熟成紅茶|可不可|kebuke	KEBUKE	0xFF0E2A47	0xFFD4AF37	https://corner-ming.github.io/ele-overture-data/logos/kebuke.png
+milksha	迷客夏|milksha	迷客夏	0xFF2E5E3E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/milksha.png
+macu	麻古茶坊|麻古|macu	麻古	0xFFCC1E26	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/macu.png
+dayungs	大苑子|dayung	大苑子	0xFF7CB518	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/dayungs.png
+guiji	龜記|guiji	龜記	0xFF1F4D3A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/guiji.png
+truedan	珍煮丹|truedan	珍煮丹	0xFF2B1E1A	0xFFD9A641	https://corner-ming.github.io/ele-overture-data/logos/truedan.png
+hechalou	鶴茶樓|hechalou	鶴茶樓	0xFF24443B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/hechalou.png
+aniceholiday	一沐日|aniceholiday	一沐日	0xFF2F5D46	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/aniceholiday.png
+chunshuitang	春水堂|chun shui tang	春水堂	0xFF8B1E1E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/chunshuitang.png
+presotea	鮮茶道|presotea	鮮茶道	0xFF007A33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/presotea.png
+teatop	tea top|第一味|teatop	TT	0xFFE85D04	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/teatop.png
+wanpo	萬波|wanpo	萬波	0xFF1D3557	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/wanpo.png
 coco	coco都可|coco 都可	CoCo	0xFFFF6A00	0xFFFFFFFF	
 wootea	五桐號|wootea	五桐號	0xFF344E41	0xFFFFFFFF	
-dejeng	得正|dejeng	得正	0xFF0F3D91	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dejeng.com&size=256
+dejeng	得正|dejeng	得正	0xFF0F3D91	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/dejeng.png
 ugtea	ug樂己|ug tea	UG	0xFF1A1A1A	0xFFD9F99D	
-mwd	麥味登|my warm day	MWD	0xFFE60012	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mwd.com.tw&size=256
-laya	拉亞漢堡|laya burger|拉亞	LAYA	0xFFFF6B00	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.laya.com.tw&size=256
-macc	早安美芝城|美芝城	美芝城	0xFFE65100	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.macc.com.tw&size=256
-qburger	q burger|qburger	QB	0xFFE60012	0xFFFFD100	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.qburger.com.tw&size=256
-morningcall	晨間廚房	晨間	0xFF007A3D	0xFFFFFFFF	
-sushiexpress	爭鮮|sushi express	爭鮮	0xFF2D2D2D	0xFFE60012	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sushiexpress.com.tw&size=256
-hamazushi	はま壽司|hama壽司|hamazushi|濱壽司	HAMA	0xFF003865	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hamazushi.com&size=256
-sushiro	壽司郎|sushiro	壽司郎	0xFFC8102E	0xFFFFFFFF	
+mwd	麥味登|my warm day	MWD	0xFFE60012	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/mwd.png
+laya	拉亞漢堡|laya burger|拉亞	LAYA	0xFFFF6B00	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/laya.png
+macc	早安美芝城|美芝城	美芝城	0xFFE65100	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/macc.png
+qburger	q burger|qburger	QB	0xFFE60012	0xFFFFD100	https://corner-ming.github.io/ele-overture-data/logos/qburger.png
+morningcall	晨間廚房	晨間	0xFF007A3D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/morningcall.png
+sushiexpress	爭鮮|sushi express	爭鮮	0xFF2D2D2D	0xFFE60012	https://corner-ming.github.io/ele-overture-data/logos/sushiexpress.png
+hamazushi	はま壽司|hama壽司|hamazushi|濱壽司	HAMA	0xFF003865	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/hamazushi.png
+sushiro	壽司郎|sushiro	壽司郎	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/sushiro.png
 kurasushi	藏壽司|kura sushi	藏	0xFF1A237E	0xFFFFFFFF	
-yoshinoya	吉野家|yoshinoya	吉野家	0xFFF26522	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yoshinoya.com.tw&size=256
-sukiya	すき家|sukiya|食其家	SUKI	0xFFD9261C	0xFFFFD100	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sukiya-jp.com.tw&size=256
-matsuya	松屋|matsuya	松屋	0xFF005BAC	0xFFFFD100	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.matsuyafoods.com.tw&size=256
-ootoya	大戶屋|ootoya	大戶屋	0xFF1F2A44	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ootoya.com&size=256
-yayoi	彌生軒|yayoi	彌生軒	0xFF4A3728	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yayoi.com.tw&size=256
-saboten	勝博殿|saboten	勝博殿	0xFF006341	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.saboten.com.tw&size=256
-marugame	丸龜製麵|marugame	丸龜	0xFF1C1C1C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.marugame.com.tw&size=256
-ippudo	一風堂|ippudo	一風堂	0xFFC4161C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ippudo.com.tw&size=256
-kagetsu	花月嵐|kagetsu	花月嵐	0xFF212121	0xFFFFAB00	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kagetsu.com.tw&size=256
-ichiran	一蘭拉麵|一蘭|ichiran	一蘭	0xFF1D4D2B	0xFFE60012	
-saliya	薩莉亞|saizeriya	薩莉亞	0xFF00843D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.saliya.com.tw&size=256
-8way	八方雲集|8way	八方	0xFFD9251D	0xFFFFFFFF	
-dintaifung	鼎泰豐|din tai fung	鼎泰豐	0xFFC8102E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dintaifungusa.com&size=256
-wutau	悟饕|池上飯包	悟饕	0xFFB71C1C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wu-tau.com&size=256
+yoshinoya	吉野家|yoshinoya	吉野家	0xFFF26522	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/yoshinoya.png
+sukiya	すき家|sukiya|食其家	SUKI	0xFFD9261C	0xFFFFD100	https://corner-ming.github.io/ele-overture-data/logos/sukiya.png
+matsuya	松屋|matsuya	松屋	0xFF005BAC	0xFFFFD100	https://corner-ming.github.io/ele-overture-data/logos/matsuya.png
+ootoya	大戶屋|ootoya	大戶屋	0xFF1F2A44	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ootoya.png
+yayoi	彌生軒|yayoi	彌生軒	0xFF4A3728	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/yayoi.png
+saboten	勝博殿|saboten	勝博殿	0xFF006341	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/saboten.png
+marugame	丸龜製麵|marugame	丸龜	0xFF1C1C1C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/marugame.png
+ippudo	一風堂|ippudo	一風堂	0xFFC4161C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ippudo.png
+kagetsu	花月嵐|kagetsu	花月嵐	0xFF212121	0xFFFFAB00	https://corner-ming.github.io/ele-overture-data/logos/kagetsu.png
+ichiran	一蘭拉麵|一蘭|ichiran	一蘭	0xFF1D4D2B	0xFFE60012	https://corner-ming.github.io/ele-overture-data/logos/ichiran.png
+saliya	薩莉亞|saizeriya	薩莉亞	0xFF00843D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/saliya.png
+8way	八方雲集|8way	八方	0xFFD9251D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/8way.png
+dintaifung	鼎泰豐|din tai fung	鼎泰豐	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/dintaifung.png
+wutau	悟饕|池上飯包	悟饕	0xFFB71C1C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/wutau.png
 liangshehan	梁社漢	梁社漢	0xFF003B70	0xFFFFD100	
-nara	nara thai	NARA	0xFF5D1D4C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.nara.com.tw&size=256
-verythai	非常泰|very thai	非常泰	0xFFD32F2F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.verythai.com.tw&size=256
-thaitown	瓦城	瓦城	0xFFB71C1C	0xFFFFFFFF	
-12hotpot	石二鍋|12hotpot	石二鍋	0xFF6B8E23	0xFFFFFFFF	
-jhujian	築間|jhujian	築間	0xFF1E2228	0xFFC5A253	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.jhujian.com.tw&size=256
-wowprime	王品牛排|王品	王品	0xFF8B1538	0xFFFFFFFF	
-tokiya	陶板屋|tokiya	陶板屋	0xFF5E2750	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tokiya.com.tw&size=256
+nara	nara thai	NARA	0xFF5D1D4C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/nara.png
+verythai	非常泰|very thai	非常泰	0xFFD32F2F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/verythai.png
+thaitown	瓦城	瓦城	0xFFB71C1C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/thaitown.png
+12hotpot	石二鍋|12hotpot	石二鍋	0xFF6B8E23	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/12hotpot.png
+jhujian	築間|jhujian	築間	0xFF1E2228	0xFFC5A253	https://corner-ming.github.io/ele-overture-data/logos/jhujian.png
+wowprime	王品牛排|王品	王品	0xFF8B1538	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/wowprime.png
+tokiya	陶板屋|tokiya	陶板屋	0xFF5E2750	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/tokiya.png
 tasty	西堤|tasty	TASTy	0xFFC8102E	0xFFFFFFFF	
-giguo	聚日式鍋物|聚北海道鍋物	聚	0xFF7B1F2A	0xFFFFFFFF	
-haidilao	海底撈|haidilao	海底撈	0xFFE60012	0xFFFFFFFF	
-wulao	無老鍋|wulao	無老鍋	0xFF2B2118	0xFFD4AF37	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wulao.com.tw&size=256
-tripodking	鼎王|tripodking	鼎王	0xFF3E1C1C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tripodking.com.tw&size=256
-chilis	chili's|chilis	Chili's	0xFFE31837	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chilis.com.tw&size=256
-tgifridays	friday's|tgi fridays|星期五餐廳	TGI	0xFFD61920	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tgifridays.com&size=256
-texasroadhouse	texas roadhouse|德州鮮切牛排	TRH	0xFF4A2511	0xFFFFC72C	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.texasroadhouse.com&size=256
-outback	outback|澳美客	OUT	0xFF8B0000	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.outback.com&size=256
-7eleven	7-eleven|7-11|統一超商	7-11	0xFF007A53	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.7eleven.com.au&size=256
-familymart	全家便利商店|familymart	Family	0xFF009944	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.family.co.jp&size=256
-costco	好市多|costco	COSTCO	0xFF005DAA	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.costco.com.tw&size=256
-ikea	ikea|宜家	IKEA	0xFF0058A3	0xFFFFDB00	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ikea.com.tw&size=256
-carrefour	家樂福|carrefour	家樂福	0xFF004E9E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.carrefour.com.tw&size=256
-apple203	蘋果203|apple 203|apple203	203	0xFFD9251D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.apple203.com.tw&size=256
-arabica	% arabica|arabica coffee	%	0xFF1F1F1F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.arabica.coffee&size=256
-bellini	貝里尼|bellini pasta	BELLINI	0xFF8B1E1E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bellinipasta.com.tw&size=256
-buckskin	柏克金|buckskin	柏克金	0xFFB8860B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.buckskin.com.tw&size=256
-chamonix	夏慕尼|chamonix	夏慕尼	0xFF1B365D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chamonix.com.tw&size=256
-cheogajip	起家雞|cheogajip	起家雞	0xFFC8102E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.cheogajip.com.tw&size=256
-chientu	錢都|錢都日式涮涮鍋	錢都	0xFFD9261C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chientu.com.tw&size=256
-cityburger	城市漢堡|city burger	城市漢堡	0xFFE86100	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.cityburger.com.tw&size=256
-dawang	帝王食補	帝王食補	0xFF8B1E1E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dawang.com.tw&size=256
+giguo	聚日式鍋物|聚北海道鍋物	聚	0xFF7B1F2A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/giguo.png
+haidilao	海底撈|haidilao	海底撈	0xFFE60012	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/haidilao.png
+wulao	無老鍋|wulao	無老鍋	0xFF2B2118	0xFFD4AF37	https://corner-ming.github.io/ele-overture-data/logos/wulao.png
+tripodking	鼎王|tripodking	鼎王	0xFF3E1C1C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/tripodking.png
+chilis	chili's|chilis	Chili's	0xFFE31837	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/chilis.png
+tgifridays	friday's|tgi fridays|星期五餐廳	TGI	0xFFD61920	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/tgifridays.png
+texasroadhouse	texas roadhouse|德州鮮切牛排	TRH	0xFF4A2511	0xFFFFC72C	https://corner-ming.github.io/ele-overture-data/logos/texasroadhouse.png
+outback	outback|澳美客	OUT	0xFF8B0000	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/outback.png
+7eleven	7-eleven|7-11|統一超商	7-11	0xFF007A53	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/7eleven.png
+familymart	全家便利商店|familymart	Family	0xFF009944	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/familymart.png
+costco	好市多|costco	COSTCO	0xFF005DAA	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/costco.png
+ikea	ikea|宜家	IKEA	0xFF0058A3	0xFFFFDB00	https://corner-ming.github.io/ele-overture-data/logos/ikea.png
+carrefour	家樂福|carrefour	家樂福	0xFF004E9E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/carrefour.png
+apple203	蘋果203|apple 203|apple203	203	0xFFD9251D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/apple203.png
+arabica	% arabica|arabica coffee	%	0xFF1F1F1F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/arabica.png
+bellini	貝里尼|bellini pasta	BELLINI	0xFF8B1E1E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/bellini.png
+buckskin	柏克金|buckskin	柏克金	0xFFB8860B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/buckskin.png
+chamonix	夏慕尼|chamonix	夏慕尼	0xFF1B365D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/chamonix.png
+cheogajip	起家雞|cheogajip	起家雞	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/cheogajip.png
+chientu	錢都|錢都日式涮涮鍋	錢都	0xFFD9261C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/chientu.png
+cityburger	城市漢堡|city burger	城市漢堡	0xFFE86100	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/cityburger.png
+dawang	帝王食補	帝王食補	0xFF8B1E1E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/dawang.png
 donmono	鮮五丼|donmono	鮮五丼	0xFFD9261C	0xFFFFFFFF	
-dookki	兩餐|dookki	兩餐	0xFFE63946	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dookki.com.tw&size=256
-formosa	鬍鬚張|formosa chang	鬍鬚張	0xFFC8102E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.formosa.com.tw&size=256
-hoganbakery	哈肯舖|hogan bakery	哈肯舖	0xFF5D3A1A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hoganbakery.com.tw&size=256
-ichibanya	coco壹番屋|壹番屋|ichibanya	壹番屋	0xFFF4B400	0xFF3E2723	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ichibanya.com.tw&size=256
-ikki	藝奇|ikki日本料理	藝奇	0xFF212121	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ikki.com.tw&size=256
-komeda	客美多|komeda	客美多	0xFF6B3E26	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.komeda.com.tw&size=256
-lawrys	勞瑞斯|lawry's|lawrys	Lawry's	0xFF4A2511	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.lawrys.com.tw&size=256
-meiandmei	美而美|瑞麟美而美	美而美	0xFFE65100	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.meiandmei.com.tw&size=256
-mitaseimen	三田製麵所|mita seimen	三田	0xFF2B2118	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mita-seimen.com&size=256
-momoparadise	mo-mo-paradise|momo壽喜燒	MO-MO	0xFF212121	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mo-mo.com.tw&size=256
-mongobeef	小蒙牛	小蒙牛	0xFFB71C1C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mongobeef.com.tw&size=256
-nenechicken	nene chicken|nene炸雞	NENE	0xFFFFC72C	0xFF1F1F1F	
-oldgod	老先覺	老先覺	0xFFC8102E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.oldgod.com.tw&size=256
-pengyuan	彭園	彭園	0xFF8B1E1E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.pengyuan.com.tw&size=256
-ricebar	時時香|rice bar	時時香	0xFFC8102E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ricebar.com.tw&size=256
-royalhost	樂雅樂|royal host	樂雅樂	0xFFE65100	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.royalhost.com.tw&size=256
-saintpaul	聖保羅烘焙|聖保羅	聖保羅	0xFF4A2511	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.saintpaul.com.tw&size=256
-sunmerry	聖瑪莉|sunmerry	聖瑪莉	0xFFD9261C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sunmerry.com.tw&size=256
-taihubrewing	臺虎精釀|台虎精釀|taihu brewing	臺虎	0xFF1F1F1F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.taihubrewing.com&size=256
-xiangduck	享鴨|xiang duck	享鴨	0xFF1B4D3E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.xiangduck.com.tw&size=256
+dookki	兩餐|dookki	兩餐	0xFFE63946	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/dookki.png
+formosa	鬍鬚張|formosa chang	鬍鬚張	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/formosa.png
+hoganbakery	哈肯舖|hogan bakery	哈肯舖	0xFF5D3A1A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/hoganbakery.png
+ichibanya	coco壹番屋|壹番屋|ichibanya	壹番屋	0xFFF4B400	0xFF3E2723	https://corner-ming.github.io/ele-overture-data/logos/ichibanya.png
+ikki	藝奇|ikki日本料理	藝奇	0xFF212121	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ikki.png
+komeda	客美多|komeda	客美多	0xFF6B3E26	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/komeda.png
+lawrys	勞瑞斯|lawry's|lawrys	Lawry's	0xFF4A2511	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/lawrys.png
+meiandmei	美而美|瑞麟美而美	美而美	0xFFE65100	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/meiandmei.png
+mitaseimen	三田製麵所|mita seimen	三田	0xFF2B2118	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/mitaseimen.png
+momoparadise	mo-mo-paradise|momo壽喜燒	MO-MO	0xFF212121	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/momoparadise.png
+mongobeef	小蒙牛	小蒙牛	0xFFB71C1C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/mongobeef.png
+nenechicken	nene chicken|nene炸雞	NENE	0xFFFFC72C	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/nenechicken.png
+oldgod	老先覺	老先覺	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/oldgod.png
+pengyuan	彭園	彭園	0xFF8B1E1E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/pengyuan.png
+ricebar	時時香|rice bar	時時香	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ricebar.png
+royalhost	樂雅樂|royal host	樂雅樂	0xFFE65100	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/royalhost.png
+saintpaul	聖保羅烘焙|聖保羅	聖保羅	0xFF4A2511	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/saintpaul.png
+sunmerry	聖瑪莉|sunmerry	聖瑪莉	0xFFD9261C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/sunmerry.png
+taihubrewing	臺虎精釀|台虎精釀|taihu brewing	臺虎	0xFF1F1F1F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/taihubrewing.png
+xiangduck	享鴨|xiang duck	享鴨	0xFF1B4D3E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/xiangduck.png
 zhenfang	真芳|真芳碳烤吐司	真芳	0xFFD9261C	0xFFFFFFFF	
-zhuji	朱記餡餅粥|朱記	朱記	0xFFB71C1C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.zhuji.com.tw&size=256
-afuri	afuri|阿夫利	AFURI	0xFF1F1F1F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.afuri.com&size=256
-baskinrobbins	31冰淇淋|baskin-robbins|baskin robbins	31	0xFFE91E63	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.baskinrobbins.com&size=256
-bbqchicken	bb.q chicken|bb.q韓式炸雞	bb.q	0xFFC8102E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bbqchicken.com&size=256
-chateraise	chateraise|châteraisé|莎得徠茲	Chateraise	0xFF6D4C41	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chateraise.co.jp&size=256
-donki	唐吉訶德|don don donki|donki	DONKI	0xFF005BAC	0xFFFFD100	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.donki.com&size=256
-doutor	羅多倫|doutor	DOUTOR	0xFFF4B400	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.doutor.co.jp&size=256
-feastogether	饗食天堂|饗饗|旭集|開飯川食堂|饗泰多|果然匯|真珠台灣佳味	饗賓	0xFF8B1538	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.feastogether.com.tw&size=256
-godiva	godiva	GODIVA	0xFF4A2511	0xFFD4AF37	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.godiva.com.tw&size=256
-hooters	hooters	HOOTERS	0xFFFF6B00	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hooters.com&size=256
+zhuji	朱記餡餅粥|朱記	朱記	0xFFB71C1C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/zhuji.png
+afuri	afuri|阿夫利	AFURI	0xFF1F1F1F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/afuri.png
+baskinrobbins	31冰淇淋|baskin-robbins|baskin robbins	31	0xFFE91E63	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/baskinrobbins.png
+bbqchicken	bb.q chicken|bb.q韓式炸雞	bb.q	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/bbqchicken.png
+chateraise	chateraise|châteraisé|莎得徠茲	Chateraise	0xFF6D4C41	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/chateraise.png
+donki	唐吉訶德|don don donki|donki	DONKI	0xFF005BAC	0xFFFFD100	https://corner-ming.github.io/ele-overture-data/logos/donki.png
+doutor	羅多倫|doutor	DOUTOR	0xFFF4B400	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/doutor.png
+feastogether	饗食天堂|饗饗|旭集|開飯川食堂|饗泰多|果然匯|真珠台灣佳味	饗賓	0xFF8B1538	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/feastogether.png
+godiva	godiva	GODIVA	0xFF4A2511	0xFFD4AF37	https://corner-ming.github.io/ele-overture-data/logos/godiva.png
+hooters	hooters	HOOTERS	0xFFFF6B00	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/hooters.png
 kanpai	乾杯燒肉|老乾杯|乾杯	乾杯	0xFF212121	0xFFFFFFFF	
-kyochon	橋村炸雞|kyochon	橋村	0xFF6D4C41	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kyochon.com&size=256
-ladym	lady m	LADY M	0xFF212121	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ladym.com&size=256
-muji	cafe&meal muji|café&meal muji|無印良品	MUJI	0xFF7F0019	0xFFFFFFFF	
-pepperlunch	胡椒廚房|pepper lunch	胡椒	0xFFE65100	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.pepperlunch.com&size=256
-royce	royce'|royce巧克力	ROYCE'	0xFF1A237E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.royce.com&size=256
-timhowan	添好運|tim ho wan	添好運	0xFF007A33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.timhowan.com&size=256
-tullys	tully's|tullys coffee	TULLY'S	0xFF006341	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tullys.co.jp&size=256
+kyochon	橋村炸雞|kyochon	橋村	0xFF6D4C41	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/kyochon.png
+ladym	lady m	LADY M	0xFF212121	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ladym.png
+muji	cafe&meal muji|café&meal muji|無印良品	MUJI	0xFF7F0019	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/muji.png
+pepperlunch	胡椒廚房|pepper lunch	胡椒	0xFFE65100	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/pepperlunch.png
+royce	royce'|royce巧克力	ROYCE'	0xFF1A237E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/royce.png
+timhowan	添好運|tim ho wan	添好運	0xFF007A33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/timhowan.png
+tullys	tully's|tullys coffee	TULLY'S	0xFF006341	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/tullys.png
 yakinikulike	燒肉like|yakiniku like	LIKE	0xFFC8102E	0xFFFFFFFF	
 dandan	丹丹漢堡	丹丹	0xFFE60012	0xFFFFD100	
-3s	三商巧福	三商	0xFFC8102E	0xFFFFFFFF	
-tonkatsu	福勝亭	福勝亭	0xFFD9261C	0xFFFFFFFF	
+3s	三商巧福	三商	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/3s.png
+tonkatsu	福勝亭	福勝亭	0xFFD9261C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/tonkatsu.png
 4way	四海遊龍	四海	0xFF005BAC	0xFFFFFFFF	
 karuisawa	輕井澤鍋物|輕井澤	輕井澤	0xFF2B2118	0xFFD4AF37	
 chaliu	茶六燒肉|茶六	茶六	0xFF1F1F1F	0xFFD4AF37	
 mala	馬辣|新馬辣	馬辣	0xFFC8102E	0xFFFFFFFF	
 3ma	三媽臭臭鍋|三媽	三媽	0xFFD9261C	0xFFFFFFFF	
 dahu	大呼過癮	大呼	0xFFE65100	0xFFFFFFFF	
-dubuhouse	涓豆腐|dubu house	涓豆腐	0xFF4A2511	0xFFFFFFFF	
+dubuhouse	涓豆腐|dubu house	涓豆腐	0xFF4A2511	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/dubuhouse.png
 suntungpao	孫東寶	孫東寶	0xFFB71C1C	0xFFFFFFFF	
 myhomesteak	我家牛排	我家	0xFFC8102E	0xFFFFFFFF	
 noblesteak	貴族世家	貴族	0xFF1A237E	0xFFFFFFFF	
 akaoni	赤鬼牛排|赤鬼	赤鬼	0xFFC8102E	0xFFFFFFFF	
-hanlin	翰林茶館|翰林茶棧	翰林	0xFF3E2723	0xFFFFFFFF	
-tenren	天仁茗茶|喫茶趣	天仁	0xFF2E5E3E	0xFFFFFFFF	
-tarobobo	清原芋圓|清原	清原	0xFF5D3A1A	0xFFFFFFFF	
-meetfresh	鮮芋仙|meet fresh	鮮芋仙	0xFF5D3A1A	0xFFFFFFFF	
-yannick	亞尼克|yannick	亞尼克	0xFFC8102E	0xFFFFFFFF	
+hanlin	翰林茶館|翰林茶棧	翰林	0xFF3E2723	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/hanlin.png
+tenren	天仁茗茶|喫茶趣	天仁	0xFF2E5E3E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/tenren.png
+tarobobo	清原芋圓|清原	清原	0xFF5D3A1A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/tarobobo.png
+meetfresh	鮮芋仙|meet fresh	鮮芋仙	0xFF5D3A1A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/meetfresh.png
+yannick	亞尼克|yannick	亞尼克	0xFFC8102E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/yannick.png
 hungruichen	洪瑞珍	洪瑞珍	0xFF006491	0xFFFFFFFF	
 hongya	弘爺漢堡|弘爺	弘爺	0xFFE65100	0xFFFFFFFF	
 jsp	呷尚寶	呷尚寶	0xFFD9261C	0xFFFFFFFF	
-hilife	萊爾富|hi-life	Hi-Life	0xFFE60012	0xFFFFFFFF	
-okmart	ok超商|ok mart|ok便利商店	OK	0xFFE60012	0xFFFFFFFF	
-ov_ciaowin	潮味決	潮味決	0xFF977376	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ciaowin.com&size=256
-ov_twrododo	肉多多	肉多多	0xFFED7B8F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.twrododo.com&size=256
-ov_mozhuting	墨竹亭	墨竹亭	0xFF7FC2BA	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mozhuting.com&size=256
-ov_ikingza	銀座杏子|杏子日式豬排	杏子	0xFFD4A033	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ikingza.com&size=256
-ov_gaibom	丐幫滷味	丐幫滷味	0xFFC42908	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.gaibom.com&size=256
-ov_kung_futea	功夫茶|kung fu tea	功夫茶	0xFF807953	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kung-futea.com&size=256
-ov_lebledor	金色三麥	金色三麥	0xFFC67A5D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.lebledor.com&size=256
-ov_mr_wish	mr.wish|mr. wish|mrwish	Mr.Wish	0xFF617B35	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mr-wish.com&size=256
-ov_gong_cha	貢茶	貢茶	0xFFB72338	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.gong-cha.com&size=256
-ov_angelhotpot	鍋賣局	鍋賣局	0xFF749820	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.angelhotpot.com&size=256
-ov_kitaro	樹太老|北澤壽喜燒	樹太老	0xFF715D50	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kitaro.tw&size=256
+hilife	萊爾富|hi-life	Hi-Life	0xFFE60012	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/hilife.png
+okmart	ok超商|ok mart|ok便利商店	OK	0xFFE60012	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/okmart.png
+ov_ciaowin	潮味決	潮味決	0xFF977376	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ciaowin.png
+ov_twrododo	肉多多	肉多多	0xFFED7B8F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_twrododo.png
+ov_mozhuting	墨竹亭	墨竹亭	0xFF7FC2BA	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_mozhuting.png
+ov_ikingza	銀座杏子|杏子日式豬排	杏子	0xFFD4A033	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_ikingza.png
+ov_gaibom	丐幫滷味	丐幫滷味	0xFFC42908	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_gaibom.png
+ov_kung_futea	功夫茶|kung fu tea	功夫茶	0xFF807953	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_kung_futea.png
+ov_lebledor	金色三麥	金色三麥	0xFFC67A5D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_lebledor.png
+ov_mr_wish	mr.wish|mr. wish|mrwish	Mr.Wish	0xFF617B35	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mr_wish.png
+ov_gong_cha	貢茶	貢茶	0xFFB72338	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_gong_cha.png
+ov_angelhotpot	鍋賣局	鍋賣局	0xFF749820	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_angelhotpot.png
+ov_kitaro	樹太老|北澤壽喜燒	樹太老	0xFF715D50	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_kitaro.png
 ov_cometrue_coffee	成真咖啡	成真咖啡	0xFF24B7E0	0xFFFFFFFF	
-ov_yihop	藝鍋物	藝鍋物	0xFFAD5504	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yihop.net&size=256
-ov_chosen_tea	丘森茶室	丘森茶室	0xFF4B695E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chosen-tea.com&size=256
-ov_giafine100	加分100|浜中特選昆布鍋物	加分100	0xFFD90F1C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.giafine100.com&size=256
-ov_weiheart	魏姐包心粉圓	魏姐	0xFF941284	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.weiheart.com&size=256
-ov_mongag	艋舺雞排	艋舺雞排	0xFFDD0919	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mongag.com&size=256
-ov_tp_tea	茶湯會	茶湯會	0xFFE60012	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tp-tea.com&size=256
-ov_cyhotpot	千葉火鍋	千葉火鍋	0xFFB62626	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.cyhotpot.net&size=256
-ov_lzpot	荖子鍋	荖子鍋	0xFF4A4342	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.lzpot.com&size=256
-ov_bamutea	八木茶飲	八木茶飲	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bamutea.com&size=256
-ov_pulau_redang	熱浪	熱浪	0xFF6B6543	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.pulau-redang.com&size=256
-ov_jtg104	太將鍋|薑太宮	太將鍋	0xFFA4414F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.jtg104.com&size=256
-ov_chunyangtea	春陽茶事	春陽茶事	0xFF9B9C27	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chunyangtea.com&size=256
-ov_itsotea	一手私藏	一手私藏	0xFFE9D3A9	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.itsotea.com&size=256
-ov_indianfoodtaiwan	馬友友印度|mayur indian	馬友友	0xFFB68D35	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.indianfoodtaiwan.com&size=256
-ov_mydiybc	自己做 烘焙聚樂部|烘焙聚樂部	自己做	0xFFD9422C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mydiybc.com&size=256
-ov_toponepot	這一鍋|這一小鍋	這一鍋	0xFFCB0006	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.toponepot.com&size=256
+ov_yihop	藝鍋物	藝鍋物	0xFFAD5504	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yihop.png
+ov_chosen_tea	丘森茶室	丘森茶室	0xFF4B695E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_chosen_tea.png
+ov_giafine100	加分100|浜中特選昆布鍋物	加分100	0xFFD90F1C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_giafine100.png
+ov_weiheart	魏姐包心粉圓	魏姐	0xFF941284	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_weiheart.png
+ov_mongag	艋舺雞排	艋舺雞排	0xFFDD0919	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mongag.png
+ov_tp_tea	茶湯會	茶湯會	0xFFE60012	0xFFFFFFFF	
+ov_cyhotpot	千葉火鍋	千葉火鍋	0xFFB62626	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_cyhotpot.png
+ov_lzpot	荖子鍋	荖子鍋	0xFF4A4342	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_lzpot.png
+ov_bamutea	八木茶飲	八木茶飲	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_bamutea.png
+ov_pulau_redang	熱浪	熱浪	0xFF6B6543	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_pulau_redang.png
+ov_jtg104	太將鍋|薑太宮	太將鍋	0xFFA4414F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_jtg104.png
+ov_chunyangtea	春陽茶事	春陽茶事	0xFF9B9C27	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_chunyangtea.png
+ov_itsotea	一手私藏	一手私藏	0xFFE9D3A9	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_itsotea.png
+ov_indianfoodtaiwan	馬友友印度|mayur indian	馬友友	0xFFB68D35	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_indianfoodtaiwan.png
+ov_mydiybc	自己做 烘焙聚樂部|烘焙聚樂部	自己做	0xFFD9422C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mydiybc.png
+ov_toponepot	這一鍋|這一小鍋	這一鍋	0xFFCB0006	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_toponepot.png
 ov_lawluggi	魯八宝涼麵	魯八宝涼麵	0xFF3E5D9F	0xFFFFFFFF	
-ov_duanchunzhen	段純貞	段純貞	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.duanchunzhen.com&size=256
-ov_matthewschoice	馬修嚴選	馬修嚴選	0xFF01371B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.matthewschoice.com&size=256
-ov_wuhuama	五花馬	五花馬	0xFF7B7B7B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wuhuama.biz&size=256
-ov_ruhcafe	路人咖啡|ruh cafe	路人	0xFFCC9762	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ruhcafe.com&size=256
-ov_doufang1994	doufun	DouFun	0xFFCF8C3D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.doufang1994.com&size=256
-ov_tttp1994	清水茶香	清水茶香	0xFF895125	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tttp1994.com&size=256
-ov_gozenkamicha	御前上茶	御前上茶	0xFF637CF7	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.gozenkamicha.com&size=256
+ov_duanchunzhen	段純貞	段純貞	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_duanchunzhen.png
+ov_matthewschoice	馬修嚴選	馬修嚴選	0xFF01371B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_matthewschoice.png
+ov_wuhuama	五花馬	五花馬	0xFF7B7B7B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_wuhuama.png
+ov_ruhcafe	路人咖啡|ruh cafe	路人	0xFFCC9762	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_ruhcafe.png
+ov_doufang1994	doufun	DouFun	0xFFCF8C3D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_doufang1994.png
+ov_tttp1994	清水茶香	清水茶香	0xFF895125	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_tttp1994.png
+ov_gozenkamicha	御前上茶	御前上茶	0xFF637CF7	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_gozenkamicha.png
 ov_yakiniku_one	one&one	ONE&ONE	0xFF585654	0xFFFFFFFF	
-ov_fujintreeshop	富錦樹	富錦樹	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.fujintreeshop.com&size=256
-ov_banjiouwoo	斑鳩的窩	斑鳩的窩	0xFF9B1E27	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.banjiouwoo.com&size=256
-ov_justgogo	紅屋牛排|艾隆義大利麵	紅屋	0xFF4CB5BC	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://justgogo.com&size=256
-ov_oma_de	oma's german|嬤菜	Oma's	0xFFC5A775	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.oma-de.com&size=256
-ov_yfjcmc	伊府將鍋燒	伊府將鍋燒	0xFF735E5B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://yfjcmc.com&size=256
-ov_sancoffee	森高砂咖啡	森高砂咖啡	0xFF998776	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sancoffee.shop&size=256
-ov_green_n_safe	green & safe|green and safe	G&S	0xFF499537	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.green-n-safe.com&size=256
+ov_fujintreeshop	富錦樹	富錦樹	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_fujintreeshop.png
+ov_banjiouwoo	斑鳩的窩	斑鳩的窩	0xFF9B1E27	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_banjiouwoo.png
+ov_justgogo	紅屋牛排|艾隆義大利麵	紅屋	0xFF4CB5BC	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_justgogo.png
+ov_oma_de	oma's german|嬤菜	Oma's	0xFFC5A775	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_oma_de.png
+ov_yfjcmc	伊府將鍋燒	伊府將鍋燒	0xFF735E5B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yfjcmc.png
+ov_sancoffee	森高砂咖啡	森高砂咖啡	0xFF998776	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_sancoffee.png
+ov_green_n_safe	green & safe|green and safe	G&S	0xFF499537	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_green_n_safe.png
 ov_umai	屋馬燒肉	屋馬燒肉	0xFFC79F62	0xFF1F1F1F	
-ov_ramble_cafe	漫步藍咖啡|ramble cafe	漫步藍	0xFF3073BA	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ramble-cafe.com&size=256
-ov_cueicha	萃茶風	萃茶風	0xFF70BEB6	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.cueicha.com&size=256
-ov_daisyhouses	雛菊|daisy villa	雛菊	0xFFDCA908	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.daisyhouses.com&size=256
-ov_chiyangcoffee	季洋	季洋	0xFF6F5F3D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chiyangcoffee.com&size=256
-ov_msgbrunch	漫時光	漫時光	0xFF906C19	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.msgbrunch.com&size=256
-ov_blike	blike	Blike	0xFFFF0A02	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://blike.tw&size=256
-ov_wupaochun	吳寶春	吳寶春	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wupaochun.com&size=256
+ov_ramble_cafe	漫步藍咖啡|ramble cafe	漫步藍	0xFF3073BA	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ramble_cafe.png
+ov_cueicha	萃茶風	萃茶風	0xFF70BEB6	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_cueicha.png
+ov_daisyhouses	雛菊|daisy villa	雛菊	0xFFDCA908	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_daisyhouses.png
+ov_chiyangcoffee	季洋	季洋	0xFF6F5F3D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_chiyangcoffee.png
+ov_msgbrunch	漫時光	漫時光	0xFF906C19	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_msgbrunch.png
+ov_blike	blike	Blike	0xFFFF0A02	0xFFFFFFFF	
+ov_wupaochun	吳寶春	吳寶春	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_wupaochun.png
 ov_anyongfresh	安永鮮	安永鮮	0xFF898328	0xFFFFFFFF	
-ov_jsy_tea	京盛宇	京盛宇	0xFF323131	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.jsy-tea.com&size=256
-ov_fatdfc	胖老爹	胖老爹	0xFFA52623	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.fatdfc.com&size=256
-ov_thefreen	樂檸漢堡	樂檸漢堡	0xFF77BB26	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.thefreen.com&size=256
-ov_noodle1895	度小月	度小月	0xFF373B3E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.noodle1895.com&size=256
+ov_jsy_tea	京盛宇	京盛宇	0xFF323131	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_jsy_tea.png
+ov_fatdfc	胖老爹	胖老爹	0xFFA52623	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_fatdfc.png
+ov_thefreen	樂檸漢堡	樂檸漢堡	0xFF77BB26	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_thefreen.png
+ov_noodle1895	度小月	度小月	0xFF373B3E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_noodle1895.png
 ov_haoluosuo	好螺嗦	好螺嗦	0xFFD28353	0xFFFFFFFF	
-ov_bite2eatpizza	薄多義	薄多義	0xFFA8A049	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bite2eatpizza.com&size=256
-ov_oldrattancoffee	荖藤咖啡|old rattan coffee	荖藤	0xFFC39627	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.oldrattancoffee.com&size=256
-ov_ricians	聯翔餅店	聯翔餅店	0xFFC33D45	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ricians.tw&size=256
+ov_bite2eatpizza	薄多義	薄多義	0xFFA8A049	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_bite2eatpizza.png
+ov_oldrattancoffee	荖藤咖啡|old rattan coffee	荖藤	0xFFC39627	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_oldrattancoffee.png
+ov_ricians	聯翔餅店	聯翔餅店	0xFFC33D45	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ricians.png
 ov_jkstudio	jk studio	JK	0xFF1F1710	0xFFFFFFFF	
-ov_jollys	卓莉手工釀啤酒|jolly 手工釀啤酒	Jolly	0xFF76A742	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.jollys.tw&size=256
-ov_rice1923	稻舍食館	稻舍食館	0xFF9D742C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.rice1923.com&size=256
-ov_owlteaforest	貓頭鷹茶森	貓頭鷹茶森	0xFF36A2CD	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://owlteaforest.com&size=256
-ov_ljydining	联亭	联亭	0xFFBC282E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ljydining.com&size=256
-ov_toasteriacafe	toasteria	TOASTERiA	0xFFB8542A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.toasteriacafe.com&size=256
-ov_twbbqno1	烤第一	烤第一	0xFFB36D62	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.twbbqno1.com&size=256
-ov_yoloscafetw	yolo's	YOLO's	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yoloscafetw.com&size=256
-ov_kaldi	kaldi	Kaldi	0xFF134992	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kaldi.tw&size=256
-ov_thomasmeat	湯瑪仕肉舖|thomas meat	湯瑪仕	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.thomasmeat.com&size=256
-ov_tksfh	tks full house|提克斯	TKS	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tksfh.com&size=256
-ov_js	真心豆行	真心豆行	0xFFC22B32	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.js.coffee&size=256
-ov_mehercafe	米賀咖啡|meher cafe	Meher	0xFF0A9EE4	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mehercafe.com&size=256
+ov_jollys	卓莉手工釀啤酒|jolly 手工釀啤酒	Jolly	0xFF76A742	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_jollys.png
+ov_rice1923	稻舍食館	稻舍食館	0xFF9D742C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_rice1923.png
+ov_owlteaforest	貓頭鷹茶森	貓頭鷹茶森	0xFF36A2CD	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_owlteaforest.png
+ov_ljydining	联亭	联亭	0xFFBC282E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ljydining.png
+ov_toasteriacafe	toasteria	TOASTERiA	0xFFB8542A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_toasteriacafe.png
+ov_twbbqno1	烤第一	烤第一	0xFFB36D62	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_twbbqno1.png
+ov_yoloscafetw	yolo's	YOLO's	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yoloscafetw.png
+ov_kaldi	kaldi	Kaldi	0xFF134992	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_kaldi.png
+ov_thomasmeat	湯瑪仕肉舖|thomas meat	湯瑪仕	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_thomasmeat.png
+ov_tksfh	tks full house|提克斯	TKS	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_tksfh.png
+ov_js	真心豆行	真心豆行	0xFFC22B32	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_js.png
+ov_mehercafe	米賀咖啡|meher cafe	Meher	0xFF0A9EE4	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mehercafe.png
 ov_onigiriplanet	飯丸屋	飯丸屋	0xFFD19C73	0xFF1F1F1F	
-ov_just_abear	只是一隻熊	只是一隻熊	0xFFE19C0A	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.just-abear.com&size=256
+ov_just_abear	只是一隻熊	只是一隻熊	0xFFE19C0A	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_just_abear.png
 ov_thofood	天和鮮物	天和鮮物	0xFF585654	0xFFFFFFFF	
-ov_wineswee	wineswee	Wineswee	0xFF661F26	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://wineswee.com&size=256
-ov_hambdas	漢堡大師	漢堡大師	0xFFDE609E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hambdas.com&size=256
+ov_wineswee	wineswee	Wineswee	0xFF661F26	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_wineswee.png
+ov_hambdas	漢堡大師	漢堡大師	0xFFDE609E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_hambdas.png
 ov_meimen	梅門	梅門	0xFFDE7E7E	0xFFFFFFFF	
-ov_mazla	麻子辣	麻子辣	0xFF4D2B1E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mazla.tw&size=256
-ov_regenthotels	晶華	晶華	0xFF023D4A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.regenthotels.com&size=256
-ov_luguocafe	爐鍋咖啡	爐鍋咖啡	0xFF432812	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.luguocafe.com&size=256
-ov_yujincafe	玉津咖啡	玉津咖啡	0xFF392F2C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yujincafe.com&size=256
-ov_yinhotpot	隱鍋	隱鍋	0xFF8E8E8E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yinhotpot.com&size=256
-ov_allday_normal	all day roasting|normal coffee	All Day	0xFF003764	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.allday-normal.com&size=256
-ov_nakamurafumi	中村文御手作	中村文	0xFF959494	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.nakamurafumi.com&size=256
-ov_cacacity	卡卡城	卡卡城	0xFF304B7E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.cacacity.tw&size=256
-ov_queenaplaza	桂田	桂田	0xFF958E6B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.queenaplaza.com&size=256
-ov_redsuntea	紅太陽	紅太陽	0xFFFF0000	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.redsuntea.com&size=256
-ov_artouch	典藏咖啡館|artco de cafe	典藏	0xFF3C3838	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.artouch.com&size=256
-ov_ruikee	瑞記海南雞	瑞記海南雞	0xFFD4392F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ruikee.tw&size=256
-ov_slashwm	予人咖啡|yuren cafe	予人	0xFF7A7A7A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://slashwm.com&size=256
-ov_wenshanroasting	聞山	聞山	0xFF2F3B26	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wenshanroasting.com&size=256
-ov_coffeenco2018	咖啡羊行	咖啡羊行	0xFFF6B3AF	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.coffeenco2018.com&size=256
-ov_dw31588	大王茶迷|大王檸檬汁	大王	0xFFC3B94E	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dw31588.com&size=256
-ov_kure8kombucha	8酵茶|kure8	KURE8	0xFFFA5414	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kure8kombucha.com&size=256
-ov_selfishburger	selfish burger|喀漢堡	喀漢堡	0xFF145AA7	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://selfishburger.com&size=256
-ov_hakka_food	董月花客家人文|鼎好崙坪	董月花	0xFF9F9F9F	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hakka-food.com&size=256
+ov_mazla	麻子辣	麻子辣	0xFF4D2B1E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mazla.png
+ov_regenthotels	晶華	晶華	0xFF023D4A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_regenthotels.png
+ov_luguocafe	爐鍋咖啡	爐鍋咖啡	0xFF432812	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_luguocafe.png
+ov_yujincafe	玉津咖啡	玉津咖啡	0xFF392F2C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yujincafe.png
+ov_yinhotpot	隱鍋	隱鍋	0xFF8E8E8E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yinhotpot.png
+ov_allday_normal	all day roasting|normal coffee	All Day	0xFF003764	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_allday_normal.png
+ov_nakamurafumi	中村文御手作	中村文	0xFF959494	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_nakamurafumi.png
+ov_cacacity	卡卡城	卡卡城	0xFF304B7E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_cacacity.png
+ov_queenaplaza	桂田	桂田	0xFF958E6B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_queenaplaza.png
+ov_redsuntea	紅太陽	紅太陽	0xFFFF0000	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_redsuntea.png
+ov_artouch	典藏咖啡館|artco de cafe	典藏	0xFF3C3838	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_artouch.png
+ov_ruikee	瑞記海南雞	瑞記海南雞	0xFFD4392F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ruikee.png
+ov_slashwm	予人咖啡|yuren cafe	予人	0xFF7A7A7A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_slashwm.png
+ov_wenshanroasting	聞山	聞山	0xFF2F3B26	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_wenshanroasting.png
+ov_coffeenco2018	咖啡羊行	咖啡羊行	0xFFF6B3AF	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_coffeenco2018.png
+ov_dw31588	大王茶迷|大王檸檬汁	大王	0xFFC3B94E	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_dw31588.png
+ov_kure8kombucha	8酵茶|kure8	KURE8	0xFFFA5414	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_kure8kombucha.png
+ov_selfishburger	selfish burger|喀漢堡	喀漢堡	0xFF145AA7	0xFFFFFFFF	
+ov_hakka_food	董月花客家人文|鼎好崙坪	董月花	0xFF9F9F9F	0xFF1F1F1F	
 ov_roastting	烘焙者咖啡	烘焙者咖啡	0xFF2F3C3D	0xFFFFFFFF	
-ov_herdorlife	禾多餐酒館	禾多餐酒館	0xFF8FCFC5	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.herdorlife.com&size=256
-ov_shinpuyuan_group	新葡苑|葡吉小廚|kitchen pucci	新葡苑	0xFF793715	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.shinpuyuan-group.com&size=256
-ov_chachathe	采采食茶|cha cha thé|cha cha the	采采	0xFF998653	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chachathe.com&size=256
-ov_chuyuan	初原麵場	初原麵場	0xFF0E2340	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chuyuan.tw&size=256
-ov_phoever	日月香越南	日月香越南	0xFF090F82	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.phoever.blog&size=256
-ov_kaffeeamadeus	阿瑪迪斯|kaffee amadeus	Amadeus	0xFFAE4B4F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kaffeeamadeus.com&size=256
-ov_maison_kayser	maison kayser	Kayser	0xFF4B4B49	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.maison-kayser.com&size=256
-ov_bencuisine	犇鐵板燒|犇 和牛館	犇	0xFFCBAC8A	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bencuisine.com&size=256
-ov_whisky_age	艾雷重擊|whisky age	WA	0xFF898781	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.whisky-age.com&size=256
-ov_m5coffee	介丘咖啡	介丘咖啡	0xFF7D9BC5	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.m5coffee.com&size=256
-ov_apanmeatbun	阿潘肉包	阿潘肉包	0xFF897B78	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.apanmeatbun.com&size=256
-ov_sheriffteaegg	所長茶葉蛋	所長茶葉蛋	0xFF872D08	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sheriffteaegg.com&size=256
-ov_minimini_tw	米里	米里	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.minimini-tw.com&size=256
-ov_mkkramen	麵匡匡	麵匡匡	0xFF112B53	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mkkramen.com&size=256
-ov_umeal	umeal	uMeal	0xFF4CB5BC	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.umeal.com&size=256
-ov_sooth_road	蔬食樂	蔬食樂	0xFF015B5E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sooth-road.com&size=256
-ov_roncafebar	ron & company|ron island	RON	0xFF282828	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.roncafebar.com&size=256
+ov_herdorlife	禾多餐酒館	禾多餐酒館	0xFF8FCFC5	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_herdorlife.png
+ov_shinpuyuan_group	新葡苑|葡吉小廚|kitchen pucci	新葡苑	0xFF793715	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_shinpuyuan_group.png
+ov_chachathe	采采食茶|cha cha thé|cha cha the	采采	0xFF998653	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_chachathe.png
+ov_chuyuan	初原麵場	初原麵場	0xFF0E2340	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_chuyuan.png
+ov_phoever	日月香越南	日月香越南	0xFF090F82	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_phoever.png
+ov_kaffeeamadeus	阿瑪迪斯|kaffee amadeus	Amadeus	0xFFAE4B4F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_kaffeeamadeus.png
+ov_maison_kayser	maison kayser	Kayser	0xFF4B4B49	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_maison_kayser.png
+ov_bencuisine	犇鐵板燒|犇 和牛館	犇	0xFFCBAC8A	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_bencuisine.png
+ov_whisky_age	艾雷重擊|whisky age	WA	0xFF898781	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_whisky_age.png
+ov_m5coffee	介丘咖啡	介丘咖啡	0xFF7D9BC5	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_m5coffee.png
+ov_apanmeatbun	阿潘肉包	阿潘肉包	0xFF897B78	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_apanmeatbun.png
+ov_sheriffteaegg	所長茶葉蛋	所長茶葉蛋	0xFF872D08	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_sheriffteaegg.png
+ov_minimini_tw	米里	米里	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_minimini_tw.png
+ov_mkkramen	麵匡匡	麵匡匡	0xFF112B53	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mkkramen.png
+ov_umeal	umeal	uMeal	0xFF4CB5BC	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_umeal.png
+ov_sooth_road	蔬食樂	蔬食樂	0xFF015B5E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_sooth_road.png
+ov_roncafebar	ron & company|ron island	RON	0xFF282828	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_roncafebar.png
 ov_sweetriceball	雙連圓仔湯|雙連o仔湯	雙連	0xFF9E5929	0xFFFFFFFF	
-ov_gihtin	偈亭泡菜鍋	偈亭泡菜鍋	0xFFBC282E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.gihtin.com&size=256
-ov_house0958020210	伙房燒烤	伙房燒烤	0xFF593519	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.house0958020210.com&size=256
-ov_5856	仁義牛肉麵	仁義牛肉麵	0xFFDC2626	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.5856.tw&size=256
-ov_muttocoffee	牧童咖啡|mutto coffee	牧童	0xFFAAAAAA	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.muttocoffee.com&size=256
-ov_smithandhsu	smith & hsu|smith+hsu	S&H	0xFF5E5E5E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.smithandhsu.com&size=256
-ov_sunrisecafes	昇咖啡	昇咖啡	0xFF7A6D66	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sunrisecafes.com&size=256
-ov_bingliuxiang	餅留香	餅留香	0xFFC6B48E	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://bingliuxiang.com&size=256
-ov_onelifeeats	魚光窯烤|onelife eats	魚光	0xFF26354B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.onelifeeats.com&size=256
-ov_rollingthai	泰滾|rolling thai	泰滾	0xFF0B6B6A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.rollingthai.tw&size=256
-ov_gueiji	圭記	圭記	0xFF413D42	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.gueiji.com&size=256
-ov_zhc_s	正好吃松	正好吃松	0xFFC21227	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.zhc-s.com&size=256
-ov_shabuong	王鍋屋	王鍋屋	0xFF901530	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.shabuong.com&size=256
+ov_gihtin	偈亭泡菜鍋	偈亭泡菜鍋	0xFFBC282E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_gihtin.png
+ov_house0958020210	伙房燒烤	伙房燒烤	0xFF593519	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_house0958020210.png
+ov_5856	仁義牛肉麵	仁義牛肉麵	0xFFDC2626	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_5856.png
+ov_muttocoffee	牧童咖啡|mutto coffee	牧童	0xFFAAAAAA	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_muttocoffee.png
+ov_smithandhsu	smith & hsu|smith+hsu	S&H	0xFF5E5E5E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_smithandhsu.png
+ov_sunrisecafes	昇咖啡	昇咖啡	0xFF7A6D66	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_sunrisecafes.png
+ov_bingliuxiang	餅留香	餅留香	0xFFC6B48E	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_bingliuxiang.png
+ov_onelifeeats	魚光窯烤|onelife eats	魚光	0xFF26354B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_onelifeeats.png
+ov_rollingthai	泰滾|rolling thai	泰滾	0xFF0B6B6A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_rollingthai.png
+ov_gueiji	圭記	圭記	0xFF413D42	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_gueiji.png
+ov_zhc_s	正好吃松	正好吃松	0xFFC21227	0xFFFFFFFF	
+ov_shabuong	王鍋屋	王鍋屋	0xFF901530	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_shabuong.png
 ov_soma_drinks	soma特調|soma 特調	SOMA	0xFFC89C60	0xFF1F1F1F	
-ov_shakogotobuy	車庫餐廳|ringoal	車庫	0xFF1E2329	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.shakogotobuy.com&size=256
+ov_shakogotobuy	車庫餐廳|ringoal	車庫	0xFF1E2329	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_shakogotobuy.png
 ov_yenchiang_hotpot	岩漿火鍋	岩漿火鍋	0xFF5E5E5E	0xFFFFFFFF	
-ov_hwayoung	華漾	華漾	0xFF935E35	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hwayoung.com&size=256
-ov_twfondueretro	狂一鍋	狂一鍋	0xFF1A5430	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.twfondueretro.com&size=256
-ov_relab	re-cafe	Re-Cafe	0xFF6A6A6A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.relab.cc&size=256
-ov_iceuna	冰封仙果|ice una	Ice Una	0xFF678026	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.iceuna.com&size=256
+ov_hwayoung	華漾	華漾	0xFF935E35	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_hwayoung.png
+ov_twfondueretro	狂一鍋	狂一鍋	0xFF1A5430	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_twfondueretro.png
+ov_relab	re-cafe	Re-Cafe	0xFF6A6A6A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_relab.png
+ov_iceuna	冰封仙果|ice una	Ice Una	0xFF678026	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_iceuna.png
 ov_simplekaffa	興波咖啡|simple kaffa	興波	0xFF6BA66D	0xFFFFFFFF	
-ov_choice_meal	厝秘	厝秘	0xFFA65342	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.choice-meal.com&size=256
-ov_quikepizza	quike pizza	Quike	0xFF141D3C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.quikepizza.com&size=256
-ov_yamakujira2016	山鯨燒肉	山鯨燒肉	0xFF8C2936	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yamakujira2016.com&size=256
-ov_ciaociaogoodfood	悄悄好食	悄悄好食	0xFFB6B6B6	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ciaociaogoodfood.com&size=256
-ov_coffeetree	雲道咖啡	雲道咖啡	0xFF140731	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.coffeetree.tw&size=256
-ov_ncw	心世紀葡萄	心世紀葡萄	0xFF818181	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ncw.tw&size=256
-ov_eggrollking	似錦	似錦	0xFF165175	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.eggrollking.tw&size=256
+ov_choice_meal	厝秘	厝秘	0xFFA65342	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_choice_meal.png
+ov_quikepizza	quike pizza	Quike	0xFF141D3C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_quikepizza.png
+ov_yamakujira2016	山鯨燒肉	山鯨燒肉	0xFF8C2936	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yamakujira2016.png
+ov_ciaociaogoodfood	悄悄好食	悄悄好食	0xFFB6B6B6	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_ciaociaogoodfood.png
+ov_coffeetree	雲道咖啡	雲道咖啡	0xFF140731	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_coffeetree.png
+ov_ncw	心世紀葡萄	心世紀葡萄	0xFF818181	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ncw.png
+ov_eggrollking	似錦	似錦	0xFF165175	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_eggrollking.png
 ov_loveuuglamping	悠悠食堂	悠悠食堂	0xFFB71F48	0xFFFFFFFF	
-ov_twjdg	戰鬥雞	戰鬥雞	0xFFCC0A19	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.twjdg.com&size=256
-ov_scooptw	桔咖啡	桔咖啡	0xFFE60012	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.scooptw.com&size=256
-ov_inovmaker	智造所	智造所	0xFFECBD36	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.inovmaker.com&size=256
-ov_cfhoney	泉發	泉發	0xFF7D7A7A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.cfhoney.com&size=256
-ov_gathering	典華雅聚	典華雅聚	0xFFB9A185	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.gathering.tw&size=256
-ov_nanchengthai	南城泰式料	南城泰式料	0xFF4CB5BC	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.nanchengthai.com&size=256
-ov_dvccoffee	達文西咖啡	達文西咖啡	0xFFB9292B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dvccoffee.com&size=256
-ov_porksongcrush	永安市場德	永安市場德	0xFFE60012	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.porksongcrush.com&size=256
+ov_twjdg	戰鬥雞	戰鬥雞	0xFFCC0A19	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_twjdg.png
+ov_scooptw	桔咖啡	桔咖啡	0xFFE60012	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_scooptw.png
+ov_inovmaker	智造所	智造所	0xFFECBD36	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_inovmaker.png
+ov_cfhoney	泉發	泉發	0xFF7D7A7A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_cfhoney.png
+ov_gathering	典華雅聚	典華雅聚	0xFFB9A185	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_gathering.png
+ov_nanchengthai	南城泰式料	南城泰式料	0xFF4CB5BC	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_nanchengthai.png
+ov_dvccoffee	達文西咖啡	達文西咖啡	0xFFB9292B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_dvccoffee.png
+ov_porksongcrush	永安市場德	永安市場德	0xFFE60012	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_porksongcrush.png
 ov_mybbq	神牛	神牛	0xFFB48A84	0xFFFFFFFF	
 ov_ushinecoffee	友享咖啡	友享咖啡	0xFF2B2D33	0xFFFFFFFF	
-ov_zilihome	紫荊學苑	紫荊學苑	0xFFB08BAC	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.zilihome.com&size=256
-ov_daintiest	原味千尋	原味千尋	0xFF391F18	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.daintiest.net&size=256
-ov_redbarn709	穀倉咖啡|red barn cafe	穀倉	0xFFB8363B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.redbarn709.com&size=256
-ov_uncletetsu_tw	徹思叔叔|uncle tetsu	徹思叔叔	0xFFAAAAAA	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.uncletetsu-tw.com&size=256
-ov_tumamina	叁星燒肉重飯	叁星	0xFF95C51C	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tumamina.com&size=256
-ov_dingin88	定迎	定迎	0xFF8A8659	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dingin88.com&size=256
-ov_qddeat	意巧軒丸子	意巧軒丸子	0xFF7D9788	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.qddeat.com&size=256
-ov_dohoalley	督賀	督賀	0xFF7C929C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dohoalley.com&size=256
-ov_magicship	豐巢咖啡	豐巢咖啡	0xFFC99B4E	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.magicship.xyz&size=256
-ov_bee_pro	蜂之鄉	蜂之鄉	0xFFE4A10B	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.bee-pro.com&size=256
-ov_tw100years	百年傳奇	百年傳奇	0xFF96B05E	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tw100years.com&size=256
-ov_napteazzz	再睡5分鐘|nap tea	再睡5分	0xFF70472D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.napteazzz.com&size=256
-ov_xingetea	xingetea	XINGEtea	0xFF144527	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.xingetea.com&size=256
-ov_mangocafebrand	芒果咖啡	芒果咖啡	0xFF8B5934	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mangocafebrand.com&size=256
-ov_niuyuen	牛園火鍋	牛園火鍋	0xFF972226	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.niuyuen.tw&size=256
-ov_muvietdining	沐越	沐越	0xFF8D8D8D	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.muvietdining.com&size=256
-ov_7teahouse	七三茶堂|7teahouse	七三	0xFF676564	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.7teahouse.com&size=256
-ov_19teahouse	拾汣茶屋	拾汣茶屋	0xFFB6AA68	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.19teahouse.com&size=256
-ov_imomentcafe	享當下|imoment caf	享當下	0xFFBA9E56	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.imomentcafe.com&size=256
-ov_mumujbaker	木木江鳥衣谷	木木	0xFF243166	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mumujbaker.com&size=256
-ov_churchs	德州小騎士	德州小騎士	0xFF94702F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.churchs.com&size=256
-ov_ema_hotpot	立馬吃一鍋	立馬吃一鍋	0xFFB41127	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ema-hotpot.com&size=256
-ov_iekei_yamatoya	橫濱家系拉麵大和家|大和家拉麵	大和家	0xFFF40002	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.iekei-yamatoya.tw&size=256
-ov_kitchoan	源吉兆庵	源吉兆庵	0xFFD85D0F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kitchoan.tw&size=256
-ov_mai_sen	邁泉	邁泉	0xFFB58C0F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mai-sen.com&size=256
-ov_kitsumuraya	橘村屋蛋糕	橘村屋蛋糕	0xFFF5CD00	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kitsumuraya.com&size=256
-ov_0227651805	星島海南雞	星島	0xFFA37E3B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.0227651805.com&size=256
-ov_yehjitea	葉家千金	葉家千金	0xFF2B4B4F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yehjitea.com&size=256
-ov_kenangancoffee	凱娜克咖啡|kenangan coffee	Kenangan	0xFF9C0001	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kenangancoffee.tw&size=256
-ov_heshen_food	柳小粉	柳小粉	0xFF852F32	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.heshen-food.com&size=256
-ov_tgc_coffee	tgc台灣咖啡|tgc taiwan coffee	TGC	0xFFC49E61	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tgc-coffee.com&size=256
-ov_sunshine_town	尋俠堂葡萄	尋俠堂葡萄	0xFF8E272B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sunshine-town.com&size=256
-ov_tangji1999	唐記滷味	唐記滷味	0xFFE67B20	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tangji1999.com&size=256
-ov_yukiswaffle	雪子鬆餅物語	雪子	0xFFBE4D3F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yukiswaffle.com&size=256
-ov_wildbbqshop	路邊烤肉	路邊烤肉	0xFFE37E55	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wildbbqshop.com&size=256
-ov_thatmilkwithtea	鮮奶紅了	鮮奶紅了	0xFF6E87B6	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.thatmilkwithtea.com&size=256
-ov_missfdessert	花轟小姐	花轟小姐	0xFF979797	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.missfdessert.com&size=256
-ov_stepbysteppatisserie	微甜時光|step by step pâtisserie	微甜時光	0xFF4F350F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.stepbysteppatisserie.com&size=256
-ov_salmon_island	鮭山島水產	鮭山島水產	0xFF52658E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.salmon-island.co&size=256
-ov_taiwan_tea	台東佳芳茶	台東佳芳茶	0xFFA88463	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.taiwan-tea.net&size=256
+ov_zilihome	紫荊學苑	紫荊學苑	0xFFB08BAC	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_zilihome.png
+ov_daintiest	原味千尋	原味千尋	0xFF391F18	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_daintiest.png
+ov_redbarn709	穀倉咖啡|red barn cafe	穀倉	0xFFB8363B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_redbarn709.png
+ov_uncletetsu_tw	徹思叔叔|uncle tetsu	徹思叔叔	0xFFAAAAAA	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_uncletetsu_tw.png
+ov_tumamina	叁星燒肉重飯	叁星	0xFF95C51C	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_tumamina.png
+ov_dingin88	定迎	定迎	0xFF8A8659	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_dingin88.png
+ov_qddeat	意巧軒丸子	意巧軒丸子	0xFF7D9788	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_qddeat.png
+ov_dohoalley	督賀	督賀	0xFF7C929C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_dohoalley.png
+ov_magicship	豐巢咖啡	豐巢咖啡	0xFFC99B4E	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_magicship.png
+ov_bee_pro	蜂之鄉	蜂之鄉	0xFFE4A10B	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_bee_pro.png
+ov_tw100years	百年傳奇	百年傳奇	0xFF96B05E	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_tw100years.png
+ov_napteazzz	再睡5分鐘|nap tea	再睡5分	0xFF70472D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_napteazzz.png
+ov_xingetea	xingetea	XINGEtea	0xFF144527	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_xingetea.png
+ov_mangocafebrand	芒果咖啡	芒果咖啡	0xFF8B5934	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mangocafebrand.png
+ov_niuyuen	牛園火鍋	牛園火鍋	0xFF972226	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_niuyuen.png
+ov_muvietdining	沐越	沐越	0xFF8D8D8D	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_muvietdining.png
+ov_7teahouse	七三茶堂|7teahouse	七三	0xFF676564	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_7teahouse.png
+ov_19teahouse	拾汣茶屋	拾汣茶屋	0xFFB6AA68	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_19teahouse.png
+ov_imomentcafe	享當下|imoment caf	享當下	0xFFBA9E56	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_imomentcafe.png
+ov_mumujbaker	木木江鳥衣谷	木木	0xFF243166	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mumujbaker.png
+ov_churchs	德州小騎士	德州小騎士	0xFF94702F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_churchs.png
+ov_ema_hotpot	立馬吃一鍋	立馬吃一鍋	0xFFB41127	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ema_hotpot.png
+ov_iekei_yamatoya	橫濱家系拉麵大和家|大和家拉麵	大和家	0xFFF40002	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_iekei_yamatoya.png
+ov_kitchoan	源吉兆庵	源吉兆庵	0xFFD85D0F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_kitchoan.png
+ov_mai_sen	邁泉	邁泉	0xFFB58C0F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_mai_sen.png
+ov_kitsumuraya	橘村屋蛋糕	橘村屋蛋糕	0xFFF5CD00	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_kitsumuraya.png
+ov_0227651805	星島海南雞	星島	0xFFA37E3B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_0227651805.png
+ov_yehjitea	葉家千金	葉家千金	0xFF2B4B4F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yehjitea.png
+ov_kenangancoffee	凱娜克咖啡|kenangan coffee	Kenangan	0xFF9C0001	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_kenangancoffee.png
+ov_heshen_food	柳小粉	柳小粉	0xFF852F32	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_heshen_food.png
+ov_tgc_coffee	tgc台灣咖啡|tgc taiwan coffee	TGC	0xFFC49E61	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_tgc_coffee.png
+ov_sunshine_town	尋俠堂葡萄	尋俠堂葡萄	0xFF8E272B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_sunshine_town.png
+ov_tangji1999	唐記滷味	唐記滷味	0xFFE67B20	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_tangji1999.png
+ov_yukiswaffle	雪子鬆餅物語	雪子	0xFFBE4D3F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yukiswaffle.png
+ov_wildbbqshop	路邊烤肉	路邊烤肉	0xFFE37E55	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_wildbbqshop.png
+ov_thatmilkwithtea	鮮奶紅了	鮮奶紅了	0xFF6E87B6	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_thatmilkwithtea.png
+ov_missfdessert	花轟小姐	花轟小姐	0xFF979797	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_missfdessert.png
+ov_stepbysteppatisserie	微甜時光|step by step pâtisserie	微甜時光	0xFF4F350F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_stepbysteppatisserie.png
+ov_salmon_island	鮭山島水產	鮭山島水產	0xFF52658E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_salmon_island.png
+ov_taiwan_tea	台東佳芳茶	台東佳芳茶	0xFFA88463	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_taiwan_tea.png
 ov_6owldoor	六扇門	六扇門	0xFFA62125	0xFFFFFFFF	
-ov_wind_birds_courts	風鳥堂	風鳥堂	0xFF8C1011	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wind-birds-courts.com&size=256
-ov_ospastryngelato	o.s.甜點工坊|o.s. 甜點工坊	O.S.	0xFF999BAD	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ospastryngelato.com&size=256
-ov_lightoflovetaiwan	flair視障咖啡|flair咖啡	Flair	0xFFF5910B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.lightoflovetaiwan.org&size=256
-ov_wumookata	巫泰式燒烤	巫泰式燒烤	0xFFDDA72F	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wumookata.com&size=256
-ov_parsleyhao	帕斯里	帕斯里	0xFF71202E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.parsleyhao.com&size=256
-ov_ibo	愛波飲樂	愛波飲樂	0xFF8D7A50	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ibo.tw&size=256
-ov_mrsuntea	太陽先生|mr.sun tea	太陽先生	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.mrsuntea.com&size=256
+ov_wind_birds_courts	風鳥堂	風鳥堂	0xFF8C1011	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_wind_birds_courts.png
+ov_ospastryngelato	o.s.甜點工坊|o.s. 甜點工坊	O.S.	0xFF999BAD	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ospastryngelato.png
+ov_lightoflovetaiwan	flair視障咖啡|flair咖啡	Flair	0xFFF5910B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_lightoflovetaiwan.png
+ov_wumookata	巫泰式燒烤	巫泰式燒烤	0xFFDDA72F	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_wumookata.png
+ov_parsleyhao	帕斯里	帕斯里	0xFF71202E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_parsleyhao.png
+ov_ibo	愛波飲樂	愛波飲樂	0xFF8D7A50	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ibo.png
+ov_mrsuntea	太陽先生|mr.sun tea	太陽先生	0xFF2B2D33	0xFFFFFFFF	
 ov_rich_bbq	尚好烤肉	尚好烤肉	0xFF9E3C2A	0xFFFFFFFF	
-ov_choucook	周師傅	周師傅	0xFFA50607	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.choucook.com&size=256
-ov_angleroasters	angle cafe	Angle	0xFF81827F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.angleroasters.com&size=256
-ov_yoshantea	遊山茶訪	遊山茶訪	0xFF666666	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yoshantea.com&size=256
+ov_choucook	周師傅	周師傅	0xFFA50607	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_choucook.png
+ov_angleroasters	angle cafe	Angle	0xFF81827F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_angleroasters.png
+ov_yoshantea	遊山茶訪	遊山茶訪	0xFF666666	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_yoshantea.png
 ov_12sukiyak	十二段鍋物	十二段	0xFF1E2244	0xFFFFFFFF	
 ov_santend	上田咖啡	上田咖啡	0xFF5B262D	0xFFFFFFFF	
 ov_sangokus	品三國	品三國	0xFFC5912E	0xFFFFFFFF	
-ov_lamaisonberry	貝瑞家	貝瑞家	0xFF1B6DA6	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.lamaisonberry.com&size=256
-ov_x_deli	夏德莉	夏德莉	0xFF2B2D33	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.x-deli.com&size=256
+ov_lamaisonberry	貝瑞家	貝瑞家	0xFF1B6DA6	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_lamaisonberry.png
+ov_x_deli	夏德莉	夏德莉	0xFF2B2D33	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_x_deli.png
 ov_ipin_cheese	懿品乳酪	懿品	0xFFE8A101	0xFF1F1F1F	
-ov_dcl1976	輪輪	輪輪	0xFF59454E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dcl1976.com&size=256
-ov_chez_jacques	chez jacques|雅客的藍帶	Jacques	0xFF0F69FF	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://chez-jacques.com&size=256
-ov_77_67	青青風車|青青星光	青青	0xFF0B4A38	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.77-67.com&size=256
-ov_standupbbq	新村站著吃	新村	0xFF713248	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.standupbbq.com&size=256
-ov_ironwoodtm	鐵木咖啡|ironwood coffee	鐵木	0xFF686868	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ironwoodtm.com&size=256
-ov_hanamidori	博多華味鳥	博多華味鳥	0xFF1D304C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hanamidori.net&size=256
-ov_ezbakingdiy	易烘	易烘	0xFF9EBFB7	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.ezbakingdiy.com&size=256
-ov_barcitynorth	bar city north|city north	CityN	0xFFE8E0D0	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://barcitynorth.com&size=256
+ov_dcl1976	輪輪	輪輪	0xFF59454E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_dcl1976.png
+ov_chez_jacques	chez jacques|雅客的藍帶	Jacques	0xFF0F69FF	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_chez_jacques.png
+ov_77_67	青青風車|青青星光	青青	0xFF0B4A38	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_77_67.png
+ov_standupbbq	新村站著吃	新村	0xFF713248	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_standupbbq.png
+ov_ironwoodtm	鐵木咖啡|ironwood coffee	鐵木	0xFF686868	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ironwoodtm.png
+ov_hanamidori	博多華味鳥	博多華味鳥	0xFF1D304C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_hanamidori.png
+ov_ezbakingdiy	易烘	易烘	0xFF9EBFB7	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_ezbakingdiy.png
+ov_barcitynorth	bar city north|city north	CityN	0xFFE8E0D0	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_barcitynorth.png
 ov_onezotea	丸作食茶	丸作	0xFF8D80BB	0xFFFFFFFF	
-ov_malulian	瑪露連	瑪露連	0xFF148A43	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.malulian.com&size=256
-ov_shihpuwagashi	24jieqi|食樸 製菓所	食樸	0xFF284E6C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.shihpuwagashi.com&size=256
+ov_malulian	瑪露連	瑪露連	0xFF148A43	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_malulian.png
+ov_shihpuwagashi	24jieqi|食樸 製菓所	食樸	0xFF284E6C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_shihpuwagashi.png
 ov_benevegdiet	茲心素	茲心素	0xFFCAA87A	0xFF1F1F1F	
 ov_chanyiyuan	蟬逸園自然	蟬逸園自然	0xFFDCA83A	0xFF1F1F1F	
-ov_shisitang	鱻食堂	鱻食堂	0xFF0C75BE	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.shisitang.tw&size=256
-ov_unicofacoffee	歐克法咖啡|unicofa	歐克法	0xFF76899F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.unicofacoffee.com&size=256
-ov_kurogeya	乾杯黑毛屋	乾杯黑毛屋	0xFFA77B56	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kurogeya.tw&size=256
-ov_sogoodseafood888	廷豐水產莎	廷豐水產莎	0xFF76627B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sogoodseafood888.com&size=256
-ov_haru	哈鹿可可|haru cafe	Haru	0xFFF90505	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://haru.cafe&size=256
-ov_ling_lan	鈴蘭碗粿	鈴蘭碗粿	0xFFA7514B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ling-lan.tw&size=256
-ov_886958526999	黑金傳奇黑	黑金傳奇黑	0xFF9F9177	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.886958526999.com&size=256
-ov_sun_cet	太禓	太禓	0xFFE2A90C	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.sun-cet.com&size=256
-ov_journeykaffe	覺旅咖啡	覺旅咖啡	0xFF3E710A	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.journeykaffe.com&size=256
-ov_cafe2surf	浪館	浪館	0xFFBE9E75	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.cafe2surf.com&size=256
-ov_jutingsishr	竹亭夕食	竹亭夕食	0xFFBC2534	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.jutingsishr.com&size=256
-ov_wanledon	汍樂滿盛	汍樂	0xFF2B2220	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wanledon.com&size=256
-ov_zenweixiang	振味香	振味香	0xFFB18E5E	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.zenweixiang.com&size=256
-ov_wangfuji	汪福記	汪福記	0xFF3A6E9F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.wangfuji.tw&size=256
-ov_joysiumei	喜樂燒臘	喜樂燒臘	0xFFED7217	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://joysiumei.com&size=256
-ov_dongjietea	東傑	東傑	0xFF657F6F	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dongjietea.com&size=256
-ov_beerbeef	beerbeef|beer beef	BeerBeef	0xFF48966B	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.beerbeef.cc&size=256
-ov_hiwalk	海邊走走	海邊走走	0xFF66ABDF	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hiwalk.co&size=256
-ov_fjezmy	輔大一粒麥	輔大一粒麥	0xFF70625C	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.fjezmy.com&size=256
-ov_zhangmenbrewing	掌門精釀|zhang men brewing	掌門	0xFFD19B4A	0xFF1F1F1F	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.zhangmenbrewing.com&size=256
-ov_chyi_fwu	奇福扁食	奇福扁食	0xFF706536	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.chyi-fwu.com&size=256
-ov_schumannsbistrono6	舒曼六號|schumann's bistro	舒曼六號	0xFF191919	0xFFFFFFFF	https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.schumannsbistrono6.com&size=256
+ov_shisitang	鱻食堂	鱻食堂	0xFF0C75BE	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_shisitang.png
+ov_unicofacoffee	歐克法咖啡|unicofa	歐克法	0xFF76899F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_unicofacoffee.png
+ov_kurogeya	乾杯黑毛屋	乾杯黑毛屋	0xFFA77B56	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_kurogeya.png
+ov_sogoodseafood888	廷豐水產莎	廷豐水產莎	0xFF76627B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_sogoodseafood888.png
+ov_haru	哈鹿可可|haru cafe	Haru	0xFFF90505	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_haru.png
+ov_ling_lan	鈴蘭碗粿	鈴蘭碗粿	0xFFA7514B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_ling_lan.png
+ov_886958526999	黑金傳奇黑	黑金傳奇黑	0xFF9F9177	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_886958526999.png
+ov_sun_cet	太禓	太禓	0xFFE2A90C	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_sun_cet.png
+ov_journeykaffe	覺旅咖啡	覺旅咖啡	0xFF3E710A	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_journeykaffe.png
+ov_cafe2surf	浪館	浪館	0xFFBE9E75	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_cafe2surf.png
+ov_jutingsishr	竹亭夕食	竹亭夕食	0xFFBC2534	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_jutingsishr.png
+ov_wanledon	汍樂滿盛	汍樂	0xFF2B2220	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_wanledon.png
+ov_zenweixiang	振味香	振味香	0xFFB18E5E	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_zenweixiang.png
+ov_wangfuji	汪福記	汪福記	0xFF3A6E9F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_wangfuji.png
+ov_joysiumei	喜樂燒臘	喜樂燒臘	0xFFED7217	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_joysiumei.png
+ov_dongjietea	東傑	東傑	0xFF657F6F	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_dongjietea.png
+ov_beerbeef	beerbeef|beer beef	BeerBeef	0xFF48966B	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_beerbeef.png
+ov_hiwalk	海邊走走	海邊走走	0xFF66ABDF	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_hiwalk.png
+ov_fjezmy	輔大一粒麥	輔大一粒麥	0xFF70625C	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_fjezmy.png
+ov_zhangmenbrewing	掌門精釀|zhang men brewing	掌門	0xFFD19B4A	0xFF1F1F1F	https://corner-ming.github.io/ele-overture-data/logos/ov_zhangmenbrewing.png
+ov_chyi_fwu	奇福扁食	奇福扁食	0xFF706536	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_chyi_fwu.png
+ov_schumannsbistrono6	舒曼六號|schumann's bistro	舒曼六號	0xFF191919	0xFFFFFFFF	https://corner-ming.github.io/ele-overture-data/logos/ov_schumannsbistrono6.png
+chunfunhow	春芳號|chun fun how	春芳號	0xFF2E5245	0xFFF4E2B8	
+seventea	七盞茶|seventea	七盞茶	0xFF3F6B4F	0xFFFFFFFF	
+mubai	沐白小農|沐白|mubai	沐白	0xFF22364A	0xFFFFFFFF	
+bayao	八曜和茶|8yotea	八曜	0xFFD9532F	0xFFFFFFFF	
+teamagic	茶の魔手|茶之魔手|茶魔	茶魔	0xFF1B5E3A	0xFFFFFFFF	
+rosehouse	先喝道|古典玫瑰園|rose house	先喝道	0xFF8A2B45	0xFFFFFFFF	
+unocha	烏弄|unocha	烏弄	0xFF2C4F3E	0xFFFFFFFF	
+johnblacktea	約翰紅茶公司|約翰紅茶	約翰	0xFF1F3B5C	0xFFFFFFFF	
+huada	樺達奶茶|樺達	樺達	0xFF5C3D2E	0xFFFFFFFF	
+ijysheng	一之軒|ijysheng	一之軒	0xFFB5651D	0xFFFFFFFF	
+tiramisu_tw	提拉米蘇精緻蛋糕|提拉米蘇	提拉米蘇	0xFF4A2C2A	0xFFF5E6D3	
+pbcafe	彼得好咖啡|peter better	彼得	0xFF2B3A42	0xFFFFFFFF	
+semuer	聖娜|semuer	聖娜	0xFF7A3E2D	0xFFFFFFFF	
+mrmark	馬可先生|mr. mark|mrmark	馬可	0xFF5B7A3B	0xFFFFFFFF	
+imei	義美|imei	義美	0xFF1B6B3A	0xFFFFFFFF	
+zhanlu	湛盧咖啡|湛盧	湛盧	0xFF2A2624	0xFFE8D4B0	
+hwroasters	黑沃咖啡|黑沃|hwroasters	黑沃	0xFF1E1E22	0xFFD4A359	
+movenpick_tw	莫凡彼|mövenpick|movenpick	莫凡彼	0xFF7A1E2C	0xFFFFFFFF	
+thaitai	這味泰泰|thaitai	這味泰泰	0xFFB83B28	0xFFFFFFFF	
+sihaidoujiang	四海豆漿	四海	0xFFC24A24	0xFFFFFFFF	
+yonghedoujiang	永和豆漿	永和	0xFFB8382A	0xFFFFFFFF	
+twogchicken	派克雞排|2派克	派克	0xFFD63A27	0xFFFFFFFF	
+laojing	老井極上燒肉|老井	老井	0xFF262322	0xFFE6C288	
+crun	碳佐麻里|crun	碳佐麻里	0xFF8C2318	0xFFFFFFFF	
+chanchi	詹記麻辣火鍋|詹記	詹記	0xFF9E2A2B	0xFFF5E8D0	
+syabuyo	涮乃葉|syabuyo	涮乃葉	0xFF5E7C3A	0xFFFFFFFF	
+hanoktofu	北村豆腐家	北村	0xFFB33A2B	0xFFFFFFFF	
+katsuya_tw	吉豚屋|katsuya	吉豚屋	0xFFC43E26	0xFFFFFFFF	
+katsumasa	靜岡勝政|勝政日式豬排	勝政	0xFF2A2827	0xFFE5C58A	
+tonchin	屯京拉麵|tonchin	屯京	0xFFB52A22	0xFFFFFFFF	
+rakumenya	樂麵屋|rakumenya	樂麵屋	0xFFC43A26	0xFFFFFFFF	
+grazie	古拉爵|grazie	古拉爵	0xFF5C2434	0xFFFFFFFF	
